@@ -78,6 +78,7 @@ TARGET_KERNEL_CONFIG := \
 
 BOARD_KERNEL_CMDLINE := \
     nosoftlockup \
+    printk.devkmsg=on \
     sysctl.kernel.firmware_config.force_sysfs_fallback=1
 BOARD_BOOTCONFIG := \
     androidboot.hardware=qcom \
