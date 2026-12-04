@@ -45,6 +45,19 @@ if [ -f /sys/devices/soc0/platform_version ]; then
 else
     soc_hwver=`cat /sys/devices/system/soc/soc0/platform_version` 2> /dev/null
 fi
+if [ -f /sys/devices/soc0/sku ]; then
+    soc_sku=`cat /sys/devices/soc0/sku` 2> /dev/null
+else
+    soc_sku=`cat /sys/devices/system/soc/soc0/sku` 2> /dev/null
+fi
+
+case "$soc_sku" in
+    "VOLCANO-1-AC")
+        setprop ro.vendor.qti.soc_sku "VOLCANO-1-AC"
+        ;;
+    *)
+        ;;
+esac
 
 if [ -f /sys/class/drm/card0-DSI-1/modes ]; then
     echo "detect" > /sys/class/drm/card0-DSI-1/status
