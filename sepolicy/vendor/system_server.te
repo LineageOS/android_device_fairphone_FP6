@@ -1,1 +1,4 @@
 allow system_server fp_mmitest_sysfs:file r_file_perms;
+
+# SoC
+get_prop(system_server, vendor_soc_sku_prop)

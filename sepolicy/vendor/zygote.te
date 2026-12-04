@@ -1,0 +1,2 @@
+# SoC
+get_prop(zygote, vendor_soc_sku_prop)
