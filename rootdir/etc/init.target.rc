@@ -133,6 +133,7 @@ on post-fs-data
     chmod 0660 /sys/class/debug_ois/afdrift
     chmod 0660 /sys/class/debug_ois/oisops
     chmod 0660 /sys/class/debug_ois/oisreg
+    chmod 0660 /sys/class/debug_ois/gyroid
 
     wait /sys/devices/platform/soc/ac0000.qcom,qupv3_0_geni_se/a80000.spi/spi_master/spi0/spi0.0/gesture_wakeup 20
     chown system system /sys/devices/platform/soc/ac0000.qcom,qupv3_0_geni_se/a80000.spi/spi_master/spi0/spi0.0/gesture_wakeup
