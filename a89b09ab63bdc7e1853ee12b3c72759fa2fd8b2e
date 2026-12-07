@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "47e0969d_0c5c8b66",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-12-07T19:30:30Z",
+      "side": 1,
+      "message": "Worked when spoofing my -AB device to set the prop and did a factory reset",
+      "revId": "a89b09ab63bdc7e1853ee12b3c72759fa2fd8b2e",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
