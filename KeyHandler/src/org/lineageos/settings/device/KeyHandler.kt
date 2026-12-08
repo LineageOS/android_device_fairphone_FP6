@@ -39,6 +39,7 @@ class KeyHandler(private val context: Context) : DeviceKeyHandler {
             )
 
     private val executorService = Executors.newSingleThreadExecutor()
+    private val switchStateTracker = SwitchStateTracker()
 
     private var wasMuted = false
     private val broadcastReceiver =
@@ -107,6 +108,9 @@ class KeyHandler(private val context: Context) : DeviceKeyHandler {
             packageContext.resources
                 .getIntArray(R.array.config_alertSliderPositionValues)
                 .indexOf(state)
+        if (!switchStateTracker.shouldApply(position, firstRun)) {
+            return
+        }
         handleMode(position, firstRun)
     }
 
