@@ -5,12 +5,15 @@
 
 package org.lineageos.settings.device
 
+import android.app.ActivityManager
 import android.app.NotificationManager
+import android.app.role.RoleManager
 import android.content.ActivityNotFoundException
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
+import android.content.pm.PackageManager
 import android.hardware.camera2.CameraCharacteristics
 import android.hardware.camera2.CameraManager
 import android.media.AudioManager
@@ -24,12 +27,17 @@ import android.util.Log
 import android.view.KeyEvent
 import com.android.internal.os.DeviceKeyHandler
 import java.io.File
+import java.util.concurrent.CompletableFuture
+import java.util.concurrent.Executor
 import java.util.concurrent.Executors
+import java.util.concurrent.TimeUnit
+import java.util.function.Consumer
 
 class KeyHandler(private val context: Context) : DeviceKeyHandler {
     private val audioManager = context.getSystemService(AudioManager::class.java)!!
     private val cameraManager = context.getSystemService(CameraManager::class.java)!!
     private val notificationManager = context.getSystemService(NotificationManager::class.java)!!
+    private val roleManager = context.getSystemService(RoleManager::class.java)!!
     private val vibrator = context.getSystemService(Vibrator::class.java)!!
 
     private val packageContext =
@@ -223,6 +231,19 @@ class KeyHandler(private val context: Context) : DeviceKeyHandler {
     }
 
     private fun setMomentsState(signal: MomentsSignal) {
+        val user = UserHandle.of(ActivityManager.getCurrentUser())
+        val momentsPackage =
+            context.packageManager
+                .queryIntentActivitiesAsUser(Intent(MOMENTS_ACTION), 0, user)
+                .firstOrNull()
+                ?.activityInfo
+                ?.packageName
+
+        // Moments limits the launcher to the active moment only while it is the home app
+        if (signal == MomentsSignal.ENABLED && momentsPackage != null) {
+            makeMomentsHome(momentsPackage, user)
+        }
+
         val started =
             try {
                 context.startActivityAsUser(
@@ -237,10 +258,94 @@ class KeyHandler(private val context: Context) : DeviceKeyHandler {
                 false
             }
 
+        if (signal == MomentsSignal.DISABLED) {
+            restoreHome(momentsPackage.orEmpty(), user)
+        }
+
         statePreferences
             .edit()
             .putBoolean(MOMENTS_ACTIVE_KEY, signal == MomentsSignal.ENABLED && started)
             .apply()
+    }
+
+    private fun makeMomentsHome(momentsPackage: String, user: UserHandle) {
+        val savedHome = SwitchAction.homeToSave(currentHome(user), momentsPackage) ?: return
+        statePreferences.edit().putString(PREVIOUS_HOME_KEY, savedHome).apply()
+        updateHomeRole("set $momentsPackage") { executor, callback ->
+            roleManager.addRoleHolderAsUser(
+                RoleManager.ROLE_HOME,
+                momentsPackage,
+                0,
+                user,
+                executor,
+                callback,
+            )
+        }
+    }
+
+    private fun restoreHome(momentsPackage: String, user: UserHandle) {
+        val savedHome = statePreferences.getString(PREVIOUS_HOME_KEY, null)
+        val action =
+            SwitchAction.homeOnDisable(
+                savedHome = savedHome,
+                currentHome = currentHome(user),
+                momentsPackage = momentsPackage,
+                savedHomeInstalled = !savedHome.isNullOrEmpty() && isInstalled(savedHome, user),
+            )
+        when (action) {
+            is HomeAction.Restore ->
+                updateHomeRole("restore ${action.packageName}") { executor, callback ->
+                    roleManager.addRoleHolderAsUser(
+                        RoleManager.ROLE_HOME,
+                        action.packageName,
+                        0,
+                        user,
+                        executor,
+                        callback,
+                    )
+                }
+            HomeAction.Clear ->
+                updateHomeRole("clear") { executor, callback ->
+                    roleManager.clearRoleHoldersAsUser(
+                        RoleManager.ROLE_HOME,
+                        0,
+                        user,
+                        executor,
+                        callback,
+                    )
+                }
+            HomeAction.Leave -> {}
+        }
+        statePreferences.edit().remove(PREVIOUS_HOME_KEY).apply()
+    }
+
+    private fun currentHome(user: UserHandle): String? =
+        roleManager.getRoleHoldersAsUser(RoleManager.ROLE_HOME, user).firstOrNull()
+
+    private fun isInstalled(packageName: String, user: UserHandle): Boolean =
+        try {
+            context.packageManager.getPackageInfoAsUser(packageName, 0, user.identifier)
+            true
+        } catch (e: PackageManager.NameNotFoundException) {
+            false
+        }
+
+    // Runs on the executor thread, so waiting here keeps the home role ahead of the Moments intent
+    private fun updateHomeRole(
+        description: String,
+        request: (Executor, Consumer<Boolean>) -> Unit,
+    ) {
+        val result = CompletableFuture<Boolean>()
+        request(context.mainExecutor) { result.complete(it) }
+        val success =
+            try {
+                result.get(ROLE_TIMEOUT_SECONDS, TimeUnit.SECONDS)
+            } catch (e: Exception) {
+                false
+            }
+        if (!success) {
+            Log.w(TAG, "Home role update failed: $description")
+        }
     }
 
     private fun sendNotification(position: Int, mode: Int) {
@@ -288,6 +393,8 @@ class KeyHandler(private val context: Context) : DeviceKeyHandler {
             "com.fairphone.spring.launcher.extra.switch_button_state"
         private const val STATE_PREFERENCES = "keyhandler_state"
         private const val MOMENTS_ACTIVE_KEY = "moments_active"
+        private const val PREVIOUS_HOME_KEY = "previous_home"
+        private const val ROLE_TIMEOUT_SECONDS = 5L
 
         // Vibration attributes
         private val HARDWARE_FEEDBACK_VIBRATION_ATTRIBUTES =
