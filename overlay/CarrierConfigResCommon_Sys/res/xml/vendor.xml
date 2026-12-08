@@ -2645,6 +2645,7 @@
         <int name="ims.sa_disable_policy_int" value="2" />
         <boolean name="sms_ims_enabled" value="true" />
         <boolean name="show_5guc_icon_bool" value="true" />
+        <boolean name="vonr_enabled_bool" value="true" />
     </carrier_config>
     <carrier_config cid="2028">
         <boolean name="carrier_wfc_ims_available_bool" value="false" />
