@@ -207,6 +207,7 @@ class AlertSliderDialog(private val context: Context) :
                 KeyHandler.ZEN_ALARMS_ONLY -> R.drawable.ic_alarm
                 KeyHandler.TORCH_ON -> R.drawable.ic_torch_on
                 KeyHandler.TORCH_OFF -> R.drawable.ic_torch_off
+                KeyHandler.FAIRPHONE_MOMENTS -> R.drawable.ic_notifications_silence
                 else -> R.drawable.ic_info
             }
         )
@@ -221,6 +222,7 @@ class AlertSliderDialog(private val context: Context) :
                 KeyHandler.ZEN_ALARMS_ONLY -> R.string.alert_slider_mode_dnd_alarms_only
                 KeyHandler.TORCH_ON -> R.string.alert_slider_mode_torch_on
                 KeyHandler.TORCH_OFF -> R.string.alert_slider_mode_torch_off
+                KeyHandler.FAIRPHONE_MOMENTS -> R.string.alert_slider_mode_fairphone_moments
                 else -> R.string.alert_slider_mode_none
             }
         )

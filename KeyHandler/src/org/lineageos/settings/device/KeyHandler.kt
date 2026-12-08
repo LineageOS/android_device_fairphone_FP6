@@ -6,6 +6,7 @@
 package org.lineageos.settings.device
 
 import android.app.NotificationManager
+import android.content.ActivityNotFoundException
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
@@ -14,10 +15,12 @@ import android.hardware.camera2.CameraCharacteristics
 import android.hardware.camera2.CameraManager
 import android.media.AudioManager
 import android.media.AudioSystem
+import android.os.UserHandle
 import android.os.VibrationAttributes
 import android.os.VibrationEffect
 import android.os.Vibrator
 import android.provider.Settings
+import android.util.Log
 import android.view.KeyEvent
 import com.android.internal.os.DeviceKeyHandler
 import java.io.File
@@ -37,6 +40,10 @@ class KeyHandler(private val context: Context) : DeviceKeyHandler {
                 packageContext.packageName + "_preferences",
                 Context.MODE_PRIVATE or Context.MODE_MULTI_PROCESS,
             )
+
+    // Kept apart from the settings file so the settings UI can't overwrite it with a stale copy
+    private val statePreferences
+        get() = packageContext.getSharedPreferences(STATE_PREFERENCES, Context.MODE_PRIVATE)
 
     private val executorService = Executors.newSingleThreadExecutor()
     private val switchStateTracker = SwitchStateTracker()
@@ -138,6 +145,16 @@ class KeyHandler(private val context: Context) : DeviceKeyHandler {
             }
 
         executorService.submit {
+            val momentsSignal =
+                SwitchAction.momentsSignal(
+                    enteringMoments = mode == FAIRPHONE_MOMENTS,
+                    momentsActive = statePreferences.getBoolean(MOMENTS_ACTIVE_KEY, false),
+                    firstRun = firstRun,
+                )
+            if (momentsSignal == MomentsSignal.DISABLED) {
+                setMomentsState(MomentsSignal.DISABLED)
+            }
+
             when (mode) {
                 AudioManager.RINGER_MODE_SILENT -> {
                     setZenMode(Settings.Global.ZEN_MODE_OFF)
@@ -176,6 +193,16 @@ class KeyHandler(private val context: Context) : DeviceKeyHandler {
                         cameraManager.setTorchMode(cameraId, mode == TORCH_ON)
                     }
                 }
+                FAIRPHONE_MOMENTS -> {
+                    // Moments manages its own DND mode
+                    audioManager.ringerModeInternal = AudioManager.RINGER_MODE_NORMAL
+                    if (muteMedia && wasMuted) {
+                        audioManager.adjustVolume(AudioManager.ADJUST_UNMUTE, 0)
+                    }
+                    if (momentsSignal == MomentsSignal.ENABLED) {
+                        setMomentsState(MomentsSignal.ENABLED)
+                    }
+                }
             }
 
             if (!firstRun) {
@@ -193,6 +220,27 @@ class KeyHandler(private val context: Context) : DeviceKeyHandler {
         while (notificationManager.zenMode != zenMode) {
             Thread.sleep(10)
         }
+    }
+
+    private fun setMomentsState(signal: MomentsSignal) {
+        val started =
+            try {
+                context.startActivityAsUser(
+                    Intent(MOMENTS_ACTION)
+                        .putExtra(MOMENTS_EXTRA_SWITCH_STATE, signal.name)
+                        .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
+                    UserHandle.CURRENT,
+                )
+                true
+            } catch (e: ActivityNotFoundException) {
+                Log.w(TAG, "No app handles $MOMENTS_ACTION", e)
+                false
+            }
+
+        statePreferences
+            .edit()
+            .putBoolean(MOMENTS_ACTIVE_KEY, signal == MomentsSignal.ENABLED && started)
+            .apply()
     }
 
     private fun sendNotification(position: Int, mode: Int) {
@@ -232,6 +280,14 @@ class KeyHandler(private val context: Context) : DeviceKeyHandler {
         private const val TORCH_OFFSET = 8
         const val TORCH_ON = TORCH_OFFSET + 0
         const val TORCH_OFF = TORCH_OFFSET + 1
+
+        // Fairphone Moments constants
+        const val FAIRPHONE_MOMENTS = 10
+        const val MOMENTS_ACTION = "com.fairphone.action.SHOW_SWITCH_BUTTON_HINT"
+        private const val MOMENTS_EXTRA_SWITCH_STATE =
+            "com.fairphone.spring.launcher.extra.switch_button_state"
+        private const val STATE_PREFERENCES = "keyhandler_state"
+        private const val MOMENTS_ACTIVE_KEY = "moments_active"
 
         // Vibration attributes
         private val HARDWARE_FEEDBACK_VIBRATION_ATTRIBUTES =
