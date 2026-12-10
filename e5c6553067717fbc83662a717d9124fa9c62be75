@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6b33c601_95f69a41",
+        "filename": "KeyHandler/src/org/lineageos/settings/device/KeyHandler.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 21290
+      },
+      "writtenOn": "2026-12-10T12:22:58Z",
+      "side": 1,
+      "message": "I\u0027m not sure if that is something we should be careful with.\nAny app may provide the intent and here we bypass the selection usually shown when multiple apps implement some intent.",
+      "range": {
+        "startLine": 238,
+        "startChar": 17,
+        "endLine": 238,
+        "endChar": 28
+      },
+      "revId": "e5c6553067717fbc83662a717d9124fa9c62be75",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
