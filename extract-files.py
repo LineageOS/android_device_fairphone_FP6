@@ -50,6 +50,11 @@ lib_fixups: lib_fixups_user_type = {
 
 
 blob_fixups: blob_fixups_user_type = {
+    'system_ext/lib64/libwfdavenhancements.so': blob_fixup()
+        .sig_replace('E8 C7 40 B9', 'E8 C3 40 B9')
+        .sig_replace('F4 C7 40 B9', 'F4 C3 40 B9')
+        .sig_replace('E8 C7 40 B9', 'E8 C3 40 B9')
+        .sig_replace('E8 C7 40 B9', 'E8 C3 40 B9'),
     'system_ext/lib64/libwfdservice.so': blob_fixup()
         .replace_needed('android.media.audio.common.types-V4-cpp.so', 'android.media.audio.common.types-V5-cpp.so'),
     (
