@@ -58,6 +58,24 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b5cebbda_eed73b93",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38991
+      },
+      "writtenOn": "2026-12-10T14:46:41Z",
+      "side": 1,
+      "message": "Apologies - original context was still only in the calyxos issue, copied below\n\ni set up a small test harness locally to emulate the switches through the emulator. it was using calyxos though.. i spent the many hours building it from source. \n\nhttps://gitlab.com/andrewalexander/fp6-switch-harness#\n\n## Basic info\n\n* Device: Fairphone 6 (FP6)\n* CalyxOS version: 8.0.5.50 (Android 17, CP2A.260605.016) (downstream of lineage-24)\n\n## Brief description of the issue\n\nThe Moments switch applies its mode again when it is nudged without crossing the detent. With the top position set to \"Normal\", a small movement of the switch (for example in a pocket) triggers the switch haptic and turns off Do Not Disturb that was enabled manually (or on a schedule).\n\n## Steps to reproduce\n\n1. Set the switch\u0027s top position to Normal, and put the switch at the top.\n2. Turn on DND from Quick Settings.\n3. Gently wiggle the switch at the top, without crossing the detent.\n\n## Expected result\n\nNothing happens until the switch actually changes position.\n\n## Actual result\n\nThe short haptic vibration triggers and DND turns off, every time the switch is wiggled.\n\n## Logs (if available, they make fixing much easier)\n\ncollected over adb\n\n```\n# getevent -lt /dev/input/event0 (fpv6_switch_key): each wiggle is one pulse, same as a real flip\n[51689.639659] EV_KEY       KEY_TAB              DOWN\n[51689.639659] EV_KEY       KEY_TAB              UP\n[51689.639659] EV_SYN       SYN_REPORT           00000000\n\n# dumpsys notification, zen log: manual DND cleared by the next wiggle\n20:33:13.561784 - set_zen_mode: important_interruptions,ZenModeBackend   (ORIGIN_USER_IN_SYSTEMUI)\n20:33:30.679725 - set_zen_mode: off,KeyHandler                           (wiggle at top)\n20:33:31.637335 - set_zen_mode: off,KeyHandler                           (wiggle at top)\n20:33:35.482776 - set_zen_mode: important_interruptions,KeyHandler       (real flip down)\n20:33:40.425952 - set_zen_mode: off,KeyHandler                           (real flip up)\n```\n\nDuring 30 s of wiggling at the top there were 54 pulses, which caused 54 `KeyHandler.handleMode` runs and 54 `set_zen_mode: off,KeyHandler` entries. The bottom position\u0027s mode was never applied, so the switch read top every time. Full captures are available on request.\n\n## Screenshots (if any)\n\n\u003cdetails\u003e\nn/a\n\u003c/details\u003e\n\n## Any other info\n\nThe cause is that `KeyHandler.populateKeyState()` re-reads `/sys/emkit/info/switch_state` on every `DO_NOT_DISTURB` pulse and calls `handleMode()` unconditionally. Pulses that don\u0027t change the position re-apply the current mode.\n\nProposed fix (this patch): apply the mode only when the position differs from the last one applied, with boot still applying unconditionally. \n\nThe logic is tested by replaying the captures above. My phone\u0027s bootloader is locked, so I tested it on a CalyxOS `sdk_phone_x86_64` emulator build instead, with a uinput `fpv6_switch_key` device and a file standing in for the switch node. There, 20 pulses without a position change applied the mode 20 times with the current KeyHandler and 0 times with the change; each real flip still applied it once.\n\nThe investigation and patch were prepared with help from an AI coding assistant (Claude). I reviewed the patch (and the logs...) and take responsibility for it.",
+      "parentUuid": "2454e082_58b28cd4",
+      "revId": "906859da9d6213dd71319c8c930a4a0b692bd242",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "87c62f0f_d789883b",
