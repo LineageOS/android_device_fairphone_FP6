@@ -46,6 +46,30 @@
       },
       "revId": "e5c6553067717fbc83662a717d9124fa9c62be75",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6940a3a3_d8d1b867",
+        "filename": "KeyHandler/src/org/lineageos/settings/device/KeyHandler.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 38991
+      },
+      "writtenOn": "2026-12-10T17:58:01Z",
+      "side": 1,
+      "message": "There is also a conflict here. Seems there are a lot of people who want to customize the switch even more with more capabilities - seems like a larger design discussion",
+      "parentUuid": "576b99dd_2660db43",
+      "range": {
+        "startLine": 238,
+        "startChar": 17,
+        "endLine": 238,
+        "endChar": 28
+      },
+      "revId": "e5c6553067717fbc83662a717d9124fa9c62be75",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
