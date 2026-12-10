@@ -34,6 +34,12 @@
     -->
     <bool name="config_enable_iwlan_handover_policy">false</bool>
 
+    <!-- Indicating whether the retry timer from setup data call response for data throttling should
+         be honored for emergency network request. By default this is off, meaning for emergency
+         network requests, the data frameworks will ignore the previous retry timer passed in from
+         setup data call response. -->
+    <bool name="config_honor_data_retry_timer_for_emergency_network">true</bool>
+
     <!-- IWLAN data service package name to bind to by default. If none is specified in an overlay,
          an empty string is passed in -->
     <string name="config_wlan_data_service_package" translatable="false">vendor.qti.iwlan</string>
@@ -51,4 +57,9 @@
          re-established on the target transport when condition is allowed for bringing up a
          new network. -->
     <bool name="config_enhanced_iwlan_handover_check">false</bool>
+
+    <!-- Indicates the maximum allowed data mode specified by the OEMs. It ensures the entitled and
+         carrier config overridden data mode by the carrier is within this value.
+         Refer to {@link CarrierConfigManager#SATELLITE_DATA_SUPPORT_MODE} to see the possible values -->
+    <integer name="max_allowed_data_mode">2</integer>
 </resources>
