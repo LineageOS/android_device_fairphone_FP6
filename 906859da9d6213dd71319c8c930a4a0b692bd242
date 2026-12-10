@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "345c35cb_503262fc",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 21290
+      },
+      "writtenOn": "2026-12-10T10:04:03Z",
+      "side": 1,
+      "message": "https://github.com/LineageOS/charter/blob/main/ai-coding-assistants.md",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 55
+      },
+      "revId": "906859da9d6213dd71319c8c930a4a0b692bd242",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "72a0202b_a2cc301e",
@@ -14,6 +37,46 @@
       "writtenOn": "2026-12-09T15:24:31Z",
       "side": 1,
       "message": "These first went to CalyxOS (review.calyxos.org 50702, 50722, \n50723). The CalyxOS maintainers asked for them to go here, since \nCalyxOS picks up `lineage-24.0` and other FP6 users benefit too. \nKeyHandler is identical in both trees, so the changes are the same.\n\nMy phone\u0027s bootloader is locked, so I tested on a CalyxOS \n`sdk_phone_x86_64` emulator build. A uinput `fpv6_switch_key` device\nand a file stood in for the switch and its sysfs node:\n\n- **Pulse fix:** 20 pulses without a position change applied the \nmode 20 times before the change and 0 times after it. Each real flip \nstill applied it once.\n- **Moments action:**\n  - \"Fairphone Moments\" shows up for each position once the app (`org.thayyil.spring.launcher` on F-Droid) is installed.\n  - Flipping to it turns on the moment\u0027s DND mode; flipping away turns it off.\n  - Pulses in place don\u0027t resend the intent.\n- **Home app:** while Moments is on, it holds the home role. Flipping away gives the role back to the previous launcher. A launcher picked by hand in the meantime is kept.\n\nThe logic is also tested on the JVM by replaying switch events captured on the phone.\n\nThe investigation and patches were prepared with help from an AI coding assistant (Claude). I reviewed them and take responsibility for them.",
+      "revId": "906859da9d6213dd71319c8c930a4a0b692bd242",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2454e082_58b28cd4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 21290
+      },
+      "writtenOn": "2026-12-10T10:04:03Z",
+      "side": 1,
+      "message": "code looks reasonable, though i don\u0027t exactly see how to trigger the issue.",
+      "revId": "906859da9d6213dd71319c8c930a4a0b692bd242",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "87c62f0f_d789883b",
+        "filename": "KeyHandler/src/org/lineageos/settings/device/SwitchStateTracker.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 21290
+      },
+      "writtenOn": "2026-12-10T10:04:03Z",
+      "side": 1,
+      "message": "Should add something like \"SPDX-FileCopyrightText: The LineageOS Project\"",
+      "range": {
+        "startLine": 2,
+        "startChar": 0,
+        "endLine": 2,
+        "endChar": 38
+      },
       "revId": "906859da9d6213dd71319c8c930a4a0b692bd242",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
