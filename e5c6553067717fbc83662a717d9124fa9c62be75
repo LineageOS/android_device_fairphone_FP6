@@ -22,6 +22,30 @@
       },
       "revId": "e5c6553067717fbc83662a717d9124fa9c62be75",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "576b99dd_2660db43",
+        "filename": "KeyHandler/src/org/lineageos/settings/device/KeyHandler.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 38991
+      },
+      "writtenOn": "2026-12-10T17:56:57Z",
+      "side": 1,
+      "message": "I had also considered a version that lets you select the specific moments by zen id that the app exposes. but the picker was getting long and it felt that that needed additional guidance. \n\nTo be honest, the entire experience even on the fairphoneOS feels a bit rough around the edges so am happy to keep working through this to get it right.",
+      "parentUuid": "6b33c601_95f69a41",
+      "range": {
+        "startLine": 238,
+        "startChar": 17,
+        "endLine": 238,
+        "endChar": 28
+      },
+      "revId": "e5c6553067717fbc83662a717d9124fa9c62be75",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
