@@ -37,6 +37,7 @@
         <string-array name="preferred_network_mode_choices" num="0" />
         <string-array name="preferred_network_mode_values" num="0" />
         <int name="default_network_mode" value="26" />
+        <boolean name="default_enable_2g_bool" value="true" />
         <string name="userAgent">FP6-MMS/2.0</string>
         <string name="uaProfUrl">https://techsupport.fairphone.com/uap/FPS_UAP.xml</string>
         <boolean name="enabledMMS" value="true" />
@@ -108,11 +109,6 @@
         <boolean name="sms_ims_enabled" value="false" />
         <boolean name="sms_cell_broadcast_enabled" value="false" />
         <int name="gea_algorithm" value="4" />
-        <int name="wb_amr" value="15" />
-        <string-array name="ecc_num_list_array" num="2">
-            <item value="112" />
-            <item value="911" />
-        </string-array>
         <boolean name="hide_network_type_apn_fields_bool" value="true" />
         <boolean name="carrier_show_require_mobile_network_when_vowifi_on_for_emergency_bool" value="true" />
     </carrier_config>
@@ -182,10 +178,6 @@
         <boolean name="allow_emergency_numbers_in_call_log_bool" value="true" />
         <boolean name="bluetooth_default_on" value="false" />
         <int name="gea_algorithm" value="7" />
-        <int name="wb_amr" value="15" />
-        <string-array name="ecc_num_list_array" num="1">
-            <item value="112" />
-        </string-array>
         <boolean name="carrier_allow_transfer_ims_call_bool" value="false" />
         <string-array name="bookmarks" num="4">
             <item value="My Vodafone" />
@@ -399,11 +391,6 @@
         <boolean name="carrier_supports_ut_over_iwlan_bool" value="true" />
         <boolean name="sms_ims_enabled" value="true" />
         <int name="smsToMmsTextThreshold" value="-1" />
-        <string-array name="ecc_num_list_array" num="3">
-            <item value="112" />
-            <item value="911" />
-            <item value="100" />
-        </string-array>
         <boolean name="sms_cell_broadcast_enabled" value="true" />
     </carrier_config>
     <carrier_config cid="2150">
@@ -448,9 +435,6 @@
         <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
         <boolean name="allow_emergency_numbers_in_call_log_bool" value="true" />
-        <string-array name="ecc_num_list_array" num="1">
-            <item value="112" />
-        </string-array>
         <string name="default_vm_number_string">5555</string>
         <boolean name="sms_ims_enabled" value="true" />
         <boolean name="sms_cell_broadcast_enabled" value="true" />
@@ -526,9 +510,6 @@
         <boolean name="editable_wfc_roaming_mode_bool" value="true" />
         <int name="maxMessageSize" value="614400" />
         <boolean name="sms_ims_enabled" value="true" />
-        <string-array name="ecc_num_list_array" num="1">
-            <item value="112" />
-        </string-array>
         <string-array name="carrier_metered_apn_types_strings" num="3">
             <item value="default" />
             <item value="dun" />
@@ -566,6 +547,7 @@
             <item value="41" />
             <item value="42" />
         </int-array>
+        <boolean name="config_distinguish_nr_icon" value="true" />
     </carrier_config>
     <carrier_config cid="27">
         <boolean name="carrier_volte_available_bool" value="true" />
@@ -589,9 +571,6 @@
         <boolean name="editable_wfc_mode_bool" value="true" />
         <boolean name="editable_wfc_roaming_mode_bool" value="true" />
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
-        <string-array name="ecc_num_list_array" num="1">
-            <item value="112" />
-        </string-array>
         <boolean name="sms_cell_broadcast_enabled" value="true" />
         <string-array name="preferred_network_mode_values" num="4">
             <item value="26" />
@@ -698,9 +677,6 @@
         <string name="vvm_type_string">vvm_type_omtp</string>
         <string name="carrier_vvm_package_name_string">fr.bouyguestelecom.vvmandroid</string>
         <string name="default_vm_number_string">+33660660001</string>
-        <string-array name="ecc_num_list_array" num="1">
-            <item value="112" />
-        </string-array>
         <int name="default_network_mode" value="26" />
         <boolean name="sms_cell_broadcast_enabled" value="true" />
         <string-array name="read_only_apn_types_string_array" num="0" />
@@ -714,9 +690,6 @@
         <boolean name="carrier_ut_provisioning_required_bool" value="false" />
         <string name="default_vm_number_string">22177</string>
         <boolean name="bluetooth_default_on" value="false" />
-        <string-array name="ecc_num_list_array" num="1">
-            <item value="112" />
-        </string-array>
         <boolean name="sms_cell_broadcast_enabled" value="true" />
     </carrier_config>
     <carrier_config cid="678">
@@ -740,9 +713,6 @@
         <int name="maxMessageSize" value="1024000" />
         <string name="default_vm_number_string">242</string>
         <boolean name="allow_emergency_numbers_in_call_log_bool" value="true" />
-        <string-array name="ecc_num_list_array" num="1">
-            <item value="112" />
-        </string-array>
         <boolean name="sms_cell_broadcast_enabled" value="true" />
         <int name="gea_algorithm" value="4" />
         <string-array name="unloggable_numbers_string_array" num="9">
@@ -778,9 +748,6 @@
         <int name="maxMessageSize" value="1024000" />
         <string name="default_vm_number_string">242</string>
         <boolean name="allow_emergency_numbers_in_call_log_bool" value="true" />
-        <string-array name="ecc_num_list_array" num="1">
-            <item value="112" />
-        </string-array>
         <boolean name="sms_cell_broadcast_enabled" value="true" />
         <int name="gea_algorithm" value="4" />
         <string-array name="unloggable_numbers_string_array" num="9">
@@ -912,6 +879,28 @@
         <boolean name="display_hd_audio_property_bool" value="false" />
         <boolean name="config_ignore_183_session_progress_bool" value="true" />
     </carrier_config>
+    <carrier_config cid="2603">
+        <boolean name="hide_enhanced_4g_lte_bool" value="false" />
+        <boolean name="enhanced_4g_lte_on_by_default_bool" value="true" />
+        <boolean name="carrier_volte_available_bool" value="true" />
+        <boolean name="config_update_service_status" value="true" />
+        <boolean name="config_update_volte_icon" value="true" />
+        <boolean name="wfc_toggle_show" value="true" />
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="carrier_default_wfc_ims_enabled_bool" value="true" />
+        <boolean name="carrier_default_wfc_ims_roaming_enabled_bool" value="true" />
+        <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
+        <boolean name="editable_wfc_mode_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="1" />
+        <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="vt_ims_enabled" value="false" />
+        <boolean name="vt_toggle_show" value="false" />
+        <boolean name="carrier_supports_ss_over_ut_bool" value="false" />
+        <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
+    </carrier_config>
     <carrier_config cid="16">
         <string name="vvm_destination_number_string">30047</string>
         <int name="vvm_port_number_int" value="0" />
@@ -988,7 +977,7 @@
         <boolean name="carrier_default_data_roaming_enabled_bool" value="false" />
         <boolean name="carrier_volte_available_bool" value="true" />
         <boolean name="enhanced_4g_lte_on_by_default_bool" value="true" />
-        <boolean name="hide_enhanced_4g_lte_bool" value="true" />
+        <boolean name="hide_enhanced_4g_lte_bool" value="false" />
         <boolean name="roaming_unlock_volte_optional_network_type_bool" value="true" />
         <boolean name="config_update_service_status" value="true" />
         <boolean name="config_update_volte_icon" value="true" />
@@ -1012,6 +1001,28 @@
         <boolean name="vvm_cellular_data_required_bool" value="false" />
         <boolean name="vvm_ssl_enabled_bool" value="true" />
         <int name="vvm_port_number_int" value="5499" />
+    </carrier_config>
+    <carrier_config cid="2605">
+        <boolean name="hide_enhanced_4g_lte_bool" value="false" />
+        <boolean name="enhanced_4g_lte_on_by_default_bool" value="true" />
+        <boolean name="carrier_volte_available_bool" value="true" />
+        <boolean name="config_update_service_status" value="true" />
+        <boolean name="config_update_volte_icon" value="true" />
+        <boolean name="wfc_toggle_show" value="true" />
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="carrier_default_wfc_ims_enabled_bool" value="true" />
+        <boolean name="carrier_default_wfc_ims_roaming_enabled_bool" value="true" />
+        <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
+        <boolean name="editable_wfc_mode_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="1" />
+        <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="vt_ims_enabled" value="false" />
+        <boolean name="vt_toggle_show" value="false" />
+        <boolean name="carrier_supports_ss_over_ut_bool" value="false" />
+        <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
     </carrier_config>
     <carrier_config mcc="228" mnc="73">
         <boolean name="hide_enhanced_4g_lte_bool" value="true" />
@@ -1120,6 +1131,7 @@
         <boolean name="sms_ims_enabled" value="true" />
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
         <boolean name="display_hd_audio_property_bool" value="true" />
+        <boolean name="default_enable_2g_bool" value="false" />
     </carrier_config>
     <carrier_config cid="4">
         <boolean name="vilte_data_is_metered_bool" value="false" />
@@ -1150,6 +1162,8 @@
         <int name="gea_algorithm" value="5" />
         <boolean name="show_ims_registration_status_bool" value="true" />
         <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="enable_carrier_display_name_resolver_bool" value="true" />
+        <int name="spn_display_condition_override_int" value="4" />
         <boolean name="config_ignore_183_session_progress_bool" value="true" />
         <boolean name="display_hd_audio_property_bool" value="false" />
         <string name="default_vm_number_string">+436762200</string>
@@ -1251,6 +1265,29 @@
         </string-array>
         <int name="default_network_mode" value="26" />
     </carrier_config>
+    <carrier_config cid="2600">
+        <boolean name="hide_enhanced_4g_lte_bool" value="false" />
+        <boolean name="enhanced_4g_lte_on_by_default_bool" value="true" />
+        <boolean name="carrier_volte_available_bool" value="true" />
+        <boolean name="config_update_service_status" value="true" />
+        <boolean name="config_update_volte_icon" value="true" />
+        <boolean name="wfc_toggle_show" value="true" />
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="carrier_default_wfc_ims_enabled_bool" value="true" />
+        <boolean name="carrier_default_wfc_ims_roaming_enabled_bool" value="true" />
+        <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
+        <boolean name="editable_wfc_mode_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="1" />
+        <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="vt_ims_enabled" value="false" />
+        <boolean name="vt_toggle_show" value="false" />
+        <boolean name="carrier_supports_ss_over_ut_bool" value="false" />
+        <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
+    </carrier_config>
+    <boolean name="carrier_default_wfc_ims_roaming_enabled_bool" value="true" />
     <carrier_config mcc="232" mnc="14">
         <boolean name="hide_enhanced_4g_lte_bool" value="true" />
         <boolean name="enhanced_4g_lte_on_by_default_bool" value="true" />
@@ -1336,11 +1373,6 @@
         <string name="default_vm_number_string">+436776000</string>
     </carrier_config>
     <carrier_config mcc="234">
-        <string-array name="ecc_num_list_array" num="3">
-            <item value="112" />
-            <item value="911" />
-            <item value="999" />
-        </string-array>
         <boolean name="sms_cell_broadcast_enabled" value="true" />
     </carrier_config>
     <carrier_config cid="1492">
@@ -1400,11 +1432,6 @@
         <int name="wfc_spn_format_idx_int" value="14" />
         <int name="wfc_data_spn_format_idx_int" value="14" />
         <int name="wfc_flight_mode_spn_format_idx_int" value="14" />
-        <string-array name="ecc_num_list_array" num="3">
-            <item value="112" />
-            <item value="911" />
-            <item value="999" />
-        </string-array>
         <string-array name="bookmarks" num="2">
             <item value="Vodafone" />
             <item value="https://www.vodafone.co.uk" />
@@ -1633,15 +1660,32 @@
         <boolean name="editable_wfc_roaming_mode_bool" value="true" />
         <int name="carrier_default_wfc_ims_mode_int" value="1" />
         <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
-        <string-array name="ecc_num_list_array" num="3">
-            <item value="112" />
-            <item value="911" />
-            <item value="999" />
-        </string-array>
         <string name="default_vm_number_string">+447458333222</string>
         <boolean name="carrier_default_data_roaming_enabled_bool" value="false" />
         <boolean name="volte_roaming" value="false" />
         <boolean name="carrier_default_wfc_ims_roaming_enabled_bool" value="false" />
+    </carrier_config>
+    <carrier_config cid="2604">
+        <boolean name="hide_enhanced_4g_lte_bool" value="false" />
+        <boolean name="enhanced_4g_lte_on_by_default_bool" value="true" />
+        <boolean name="carrier_volte_available_bool" value="true" />
+        <boolean name="config_update_service_status" value="true" />
+        <boolean name="config_update_volte_icon" value="true" />
+        <boolean name="wfc_toggle_show" value="true" />
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="carrier_default_wfc_ims_enabled_bool" value="true" />
+        <boolean name="carrier_default_wfc_ims_roaming_enabled_bool" value="true" />
+        <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
+        <boolean name="editable_wfc_mode_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="1" />
+        <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="vt_ims_enabled" value="false" />
+        <boolean name="vt_toggle_show" value="false" />
+        <boolean name="carrier_supports_ss_over_ut_bool" value="false" />
+        <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
     </carrier_config>
     <carrier_config cid="2139">
         <boolean name="carrier_volte_available_bool" value="true" />
@@ -1668,11 +1712,6 @@
         <boolean name="support_emergency_sms_over_ims_bool" value="true" />
         <boolean name="support_manage_ims_conference_call_bool" value="true" />
         <boolean name="sms_ims_enabled" value="true" />
-        <string-array name="ecc_num_list_array" num="3">
-            <item value="112" />
-            <item value="911" />
-            <item value="999" />
-        </string-array>
         <string name="carrier_vvm_package_name_string">vvm.sky</string>
         <string name="vvm_destination_number_string">886759</string>
         <string name="vvm_type_string">vvm_type_omtp</string>
@@ -1727,9 +1766,6 @@
         <boolean name="carrier_ut_provisioning_required_bool" value="false" />
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
         <boolean name="sms_ims_enabled" value="true" />
-        <string-array name="ecc_num_list_array" num="1">
-            <item value="112" />
-        </string-array>
         <boolean name="sms_cell_broadcast_enabled" value="true" />
     </carrier_config>
     <carrier_config cid="1690">
@@ -1815,9 +1851,6 @@
         <boolean name="editable_wfc_roaming_mode_bool" value="true" />
         <int name="carrier_default_wfc_ims_mode_int" value="1" />
         <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
-        <string-array name="ecc_num_list_array" num="1">
-            <item value="112" />
-        </string-array>
         <boolean name="sms_cell_broadcast_enabled" value="true" />
         <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
         <boolean name="carrier_ut_provisioning_required_bool" value="false" />
@@ -1846,12 +1879,8 @@
         <boolean name="carrier_ut_provisioning_required_bool" value="false" />
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
         <boolean name="sms_ims_enabled" value="true" />
-        <string-array name="ecc_num_list_array" num="1">
-            <item value="112" />
-        </string-array>
         <boolean name="sms_cell_broadcast_enabled" value="true" />
         <boolean name="support_manage_ims_conference_call_bool" value="true" />
-        <boolean name="rtt_downgrade_supported_bool" value="false" />
     </carrier_config>
     <carrier_config cid="958">
         <boolean name="carrier_volte_available_bool" value="true" />
@@ -2045,6 +2074,7 @@
         <boolean name="display_hd_audio_property_bool" value="false" />
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
         <boolean name="sms_cell_broadcast_enabled" value="true" />
+        <int name="carrier_ussd_method_int" value="1" />
         <string-array name="carrier_preinstall" num="2">
             <item value="de.telekom.tsc" />
             <item value="com.aura.oobe.deutsche" />
@@ -2119,6 +2149,7 @@
         </string-array>
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
         <boolean name="sms_cell_broadcast_enabled" value="true" />
+        <int name="carrier_ussd_method_int" value="1" />
         <boolean name="show_dialog_when_preferred_network_type_change_bool" value="true" />
         <int name="default_rtt_mode_int" value="1" />
         <int name="default_rtt_operation_mode_int" value="1" />
@@ -2184,6 +2215,7 @@
         <string-array name="carrier_preinstall" num="0" />
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
         <boolean name="sms_cell_broadcast_enabled" value="true" />
+        <int name="carrier_ussd_method_int" value="1" />
         <boolean name="show_dialog_when_preferred_network_type_change_bool" value="true" />
         <int name="default_rtt_mode_int" value="1" />
         <int name="default_rtt_operation_mode_int" value="1" />
@@ -2250,6 +2282,8 @@
         <int name="carrier_ussd_method_int" value="1" />
         <boolean name="carrier_show_require_mobile_network_when_vowifi_on_for_emergency_bool" value="false" />
         <boolean name="allow_emergency_numbers_in_call_log_bool" value="true" />
+        <boolean name="call_barring_supports_password_change_bool" value="false" />
+        <boolean name="call_barring_password_enabled_bool" value="true" />
         <int name="default_rtt_mode_int" value="1" />
         <int name="default_rtt_operation_mode_int" value="1" />
         <boolean name="carrier_default_dtmf_enable_bool" value="true" />
@@ -2317,6 +2351,8 @@
         <int name="carrier_ussd_method_int" value="1" />
         <boolean name="carrier_show_require_mobile_network_when_vowifi_on_for_emergency_bool" value="false" />
         <boolean name="allow_emergency_numbers_in_call_log_bool" value="true" />
+        <boolean name="call_barring_supports_password_change_bool" value="false" />
+        <boolean name="call_barring_password_enabled_bool" value="true" />
         <int name="default_rtt_mode_int" value="1" />
         <int name="default_rtt_operation_mode_int" value="1" />
         <boolean name="carrier_default_dtmf_enable_bool" value="true" />
@@ -2340,9 +2376,6 @@
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
         <string name="default_vm_number_string">5500</string>
         <boolean name="bluetooth_default_on" value="false" />
-        <string-array name="ecc_num_list_array" num="1">
-            <item value="112" />
-        </string-array>
         <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
         <boolean name="sms_cell_broadcast_enabled" value="true" />
         <int name="gea_algorithm" value="12" />
@@ -2375,11 +2408,6 @@
         <boolean name="sms_ims_enabled" value="true" />
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
         <int name="gea_algorithm" value="14" />
-        <string-array name="ecc_num_list_array" num="3">
-            <item value="112" />
-            <item value="911" />
-            <item value="999" />
-        </string-array>
         <boolean name="sms_ims_enabled" value="true" />
         <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
         <boolean name="sms_cell_broadcast_enabled" value="true" />
@@ -2409,11 +2437,6 @@
         <boolean name="sms_ims_enabled" value="true" />
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
         <int name="gea_algorithm" value="14" />
-        <string-array name="ecc_num_list_array" num="3">
-            <item value="112" />
-            <item value="911" />
-            <item value="999" />
-        </string-array>
         <boolean name="sms_ims_enabled" value="true" />
         <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
         <boolean name="sms_cell_broadcast_enabled" value="true" />
@@ -2443,11 +2466,6 @@
         <boolean name="sms_ims_enabled" value="true" />
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
         <int name="gea_algorithm" value="14" />
-        <string-array name="ecc_num_list_array" num="3">
-            <item value="112" />
-            <item value="911" />
-            <item value="999" />
-        </string-array>
         <boolean name="sms_ims_enabled" value="true" />
         <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
         <boolean name="sms_cell_broadcast_enabled" value="true" />
@@ -2477,11 +2495,6 @@
         <boolean name="sms_ims_enabled" value="true" />
         <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
         <int name="gea_algorithm" value="14" />
-        <string-array name="ecc_num_list_array" num="3">
-            <item value="112" />
-            <item value="911" />
-            <item value="999" />
-        </string-array>
         <boolean name="sms_ims_enabled" value="true" />
         <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
         <boolean name="sms_cell_broadcast_enabled" value="true" />
@@ -2501,6 +2514,28 @@
         <boolean name="editable_wfc_mode_bool" value="true" />
         <int name="carrier_default_wfc_ims_mode_int" value="2" />
         <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
+    </carrier_config>
+    <carrier_config cid="2680">
+        <boolean name="hide_enhanced_4g_lte_bool" value="false" />
+        <boolean name="enhanced_4g_lte_on_by_default_bool" value="true" />
+        <boolean name="carrier_volte_available_bool" value="true" />
+        <boolean name="config_update_service_status" value="true" />
+        <boolean name="config_update_volte_icon" value="true" />
+        <boolean name="wfc_toggle_show" value="true" />
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="carrier_default_wfc_ims_enabled_bool" value="true" />
+        <boolean name="carrier_default_wfc_ims_roaming_enabled_bool" value="true" />
+        <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
+        <boolean name="editable_wfc_mode_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="1" />
+        <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="vt_ims_enabled" value="false" />
+        <boolean name="vt_toggle_show" value="false" />
+        <boolean name="carrier_supports_ss_over_ut_bool" value="false" />
+        <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
     </carrier_config>
     <carrier_config cid="2536">
         <boolean name="hide_enhanced_4g_lte_bool" value="true" />
@@ -2527,6 +2562,7 @@
         <boolean name="vt_ims_enabled" value="false" />
         <boolean name="vt_toggle_show" value="false" />
         <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
+        <boolean name="call_barring_visibility_bool" value="false" />
         <int name="carrier_ussd_method_int" value="1" />
         <int name="vvm_port_number_int" value="1469" />
         <string name="vvm_destination_number_string">5500</string>
@@ -3018,6 +3054,630 @@
         <string name="carrier_name_string">Boost</string>
         <boolean name="hide_enhanced_4g_lte_bool" value="true" />
         <boolean name="vonr_setting_visibility_bool" value="false" />
+    </carrier_config>
+    <carrier_config cid="2517">
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="wfc_toggle_show" value="true" />
+        <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
+        <boolean name="show_wifi_calling_summary_bool" value="true" />
+        <boolean name="editable_wfc_mode_bool" value="true" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="1" />
+        <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
+        <boolean name="show_4glte_for_lte_data_icon_bool" value="true" />
+        <boolean name="show_4g_for_lte_data_icon_bool" value="false" />
+        <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
+        <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="com.google.android.dialer.display_wifi_calling_button_bool" value="true" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="vt_ims_enabled" value="false" />
+        <boolean name="vt_toggle_show" value="false" />
+        <string-array name="non_roaming_operator_string_array" num="7">
+            <item value="310" />
+            <item value="311" />
+            <item value="312" />
+            <item value="313" />
+            <item value="314" />
+            <item value="315" />
+            <item value="316" />
+        </string-array>
+        <boolean name="ims.use_tel_uri_for_pidf_xml" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
+        <boolean name="sms_cell_broadcast_enabled" value="true" />
+        <int name="recipientLimit" value="20" />
+        <boolean name="carrier_default_data_roaming_enabled_bool" value="true" />
+        <boolean name="support_add_conference_participants_bool" value="true" />
+        <boolean name="support_adhoc_conference_calls_bool" value="true" />
+        <boolean name="support_conference_call_bool" value="true" />
+        <boolean name="support_ims_conference_call_bool" value="true" />
+        <boolean name="support_manage_ims_conference_call_bool" value="true" />
+        <int name="default_rtt_mode_int" value="1" />
+        <int name="default_rtt_operation_mode_int" value="1" />
+    </carrier_config>
+    <carrier_config cid="2518">
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="wfc_toggle_show" value="true" />
+        <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
+        <boolean name="show_wifi_calling_summary_bool" value="true" />
+        <boolean name="editable_wfc_mode_bool" value="true" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="1" />
+        <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
+        <boolean name="show_4glte_for_lte_data_icon_bool" value="true" />
+        <boolean name="show_4g_for_lte_data_icon_bool" value="false" />
+        <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
+        <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="com.google.android.dialer.display_wifi_calling_button_bool" value="true" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="vt_ims_enabled" value="false" />
+        <boolean name="vt_toggle_show" value="false" />
+        <string-array name="non_roaming_operator_string_array" num="7">
+            <item value="310" />
+            <item value="311" />
+            <item value="312" />
+            <item value="313" />
+            <item value="314" />
+            <item value="315" />
+            <item value="316" />
+        </string-array>
+        <boolean name="ims.use_tel_uri_for_pidf_xml" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
+        <boolean name="sms_cell_broadcast_enabled" value="true" />
+        <int name="recipientLimit" value="20" />
+        <boolean name="carrier_default_data_roaming_enabled_bool" value="true" />
+        <boolean name="support_add_conference_participants_bool" value="true" />
+        <boolean name="support_adhoc_conference_calls_bool" value="true" />
+        <boolean name="support_conference_call_bool" value="true" />
+        <boolean name="support_ims_conference_call_bool" value="true" />
+        <boolean name="support_manage_ims_conference_call_bool" value="true" />
+        <int name="default_rtt_mode_int" value="1" />
+        <int name="default_rtt_operation_mode_int" value="1" />
+    </carrier_config>
+    <carrier_config cid="2519">
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="wfc_toggle_show" value="true" />
+        <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
+        <boolean name="show_wifi_calling_summary_bool" value="true" />
+        <boolean name="editable_wfc_mode_bool" value="true" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="1" />
+        <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
+        <boolean name="show_4glte_for_lte_data_icon_bool" value="true" />
+        <boolean name="show_4g_for_lte_data_icon_bool" value="false" />
+        <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
+        <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="com.google.android.dialer.display_wifi_calling_button_bool" value="true" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="vt_ims_enabled" value="false" />
+        <boolean name="vt_toggle_show" value="false" />
+        <string-array name="non_roaming_operator_string_array" num="7">
+            <item value="310" />
+            <item value="311" />
+            <item value="312" />
+            <item value="313" />
+            <item value="314" />
+            <item value="315" />
+            <item value="316" />
+        </string-array>
+        <boolean name="ims.use_tel_uri_for_pidf_xml" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
+        <boolean name="sms_cell_broadcast_enabled" value="true" />
+        <int name="recipientLimit" value="20" />
+        <boolean name="carrier_default_data_roaming_enabled_bool" value="true" />
+        <boolean name="support_add_conference_participants_bool" value="true" />
+        <boolean name="support_adhoc_conference_calls_bool" value="true" />
+        <boolean name="support_conference_call_bool" value="true" />
+        <boolean name="support_ims_conference_call_bool" value="true" />
+        <boolean name="support_manage_ims_conference_call_bool" value="true" />
+        <int name="default_rtt_mode_int" value="1" />
+        <int name="default_rtt_operation_mode_int" value="1" />
+    </carrier_config>
+    <carrier_config cid="2520">
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="wfc_toggle_show" value="true" />
+        <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
+        <boolean name="show_wifi_calling_summary_bool" value="true" />
+        <boolean name="editable_wfc_mode_bool" value="true" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="1" />
+        <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
+        <boolean name="show_4glte_for_lte_data_icon_bool" value="true" />
+        <boolean name="show_4g_for_lte_data_icon_bool" value="false" />
+        <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
+        <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="com.google.android.dialer.display_wifi_calling_button_bool" value="true" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="vt_ims_enabled" value="false" />
+        <boolean name="vt_toggle_show" value="false" />
+        <string-array name="non_roaming_operator_string_array" num="7">
+            <item value="310" />
+            <item value="311" />
+            <item value="312" />
+            <item value="313" />
+            <item value="314" />
+            <item value="315" />
+            <item value="316" />
+        </string-array>
+        <boolean name="ims.use_tel_uri_for_pidf_xml" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
+        <boolean name="sms_cell_broadcast_enabled" value="true" />
+        <int name="recipientLimit" value="20" />
+        <boolean name="carrier_default_data_roaming_enabled_bool" value="true" />
+        <boolean name="support_add_conference_participants_bool" value="true" />
+        <boolean name="support_adhoc_conference_calls_bool" value="true" />
+        <boolean name="support_conference_call_bool" value="true" />
+        <boolean name="support_ims_conference_call_bool" value="true" />
+        <boolean name="support_manage_ims_conference_call_bool" value="true" />
+        <int name="default_rtt_mode_int" value="1" />
+        <int name="default_rtt_operation_mode_int" value="1" />
+    </carrier_config>
+    <carrier_config cid="2521">
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="wfc_toggle_show" value="true" />
+        <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
+        <boolean name="show_wifi_calling_summary_bool" value="true" />
+        <boolean name="editable_wfc_mode_bool" value="true" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="1" />
+        <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
+        <boolean name="show_4glte_for_lte_data_icon_bool" value="true" />
+        <boolean name="show_4g_for_lte_data_icon_bool" value="false" />
+        <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
+        <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="com.google.android.dialer.display_wifi_calling_button_bool" value="true" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="vt_ims_enabled" value="false" />
+        <boolean name="vt_toggle_show" value="false" />
+        <string-array name="non_roaming_operator_string_array" num="7">
+            <item value="310" />
+            <item value="311" />
+            <item value="312" />
+            <item value="313" />
+            <item value="314" />
+            <item value="315" />
+            <item value="316" />
+        </string-array>
+        <boolean name="ims.use_tel_uri_for_pidf_xml" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
+        <boolean name="sms_cell_broadcast_enabled" value="true" />
+        <int name="recipientLimit" value="20" />
+        <boolean name="carrier_default_data_roaming_enabled_bool" value="true" />
+        <boolean name="support_add_conference_participants_bool" value="true" />
+        <boolean name="support_adhoc_conference_calls_bool" value="true" />
+        <boolean name="support_conference_call_bool" value="true" />
+        <boolean name="support_ims_conference_call_bool" value="true" />
+        <boolean name="support_manage_ims_conference_call_bool" value="true" />
+        <int name="default_rtt_mode_int" value="1" />
+        <int name="default_rtt_operation_mode_int" value="1" />
+    </carrier_config>
+    <carrier_config cid="2528">
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="wfc_toggle_show" value="true" />
+        <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
+        <boolean name="show_wifi_calling_summary_bool" value="true" />
+        <boolean name="editable_wfc_mode_bool" value="true" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="1" />
+        <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
+        <boolean name="show_4glte_for_lte_data_icon_bool" value="true" />
+        <boolean name="show_4g_for_lte_data_icon_bool" value="false" />
+        <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
+        <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="com.google.android.dialer.display_wifi_calling_button_bool" value="true" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="vt_ims_enabled" value="false" />
+        <boolean name="vt_toggle_show" value="false" />
+        <string-array name="non_roaming_operator_string_array" num="7">
+            <item value="310" />
+            <item value="311" />
+            <item value="312" />
+            <item value="313" />
+            <item value="314" />
+            <item value="315" />
+            <item value="316" />
+        </string-array>
+        <boolean name="ims.use_tel_uri_for_pidf_xml" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
+        <boolean name="sms_cell_broadcast_enabled" value="true" />
+        <int name="recipientLimit" value="20" />
+        <boolean name="carrier_default_data_roaming_enabled_bool" value="true" />
+        <boolean name="support_add_conference_participants_bool" value="true" />
+        <boolean name="support_adhoc_conference_calls_bool" value="true" />
+        <boolean name="support_conference_call_bool" value="true" />
+        <boolean name="support_ims_conference_call_bool" value="true" />
+        <boolean name="support_manage_ims_conference_call_bool" value="true" />
+        <int name="default_rtt_mode_int" value="1" />
+        <int name="default_rtt_operation_mode_int" value="1" />
+    </carrier_config>
+    <carrier_config cid="2613">
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="wfc_toggle_show" value="true" />
+        <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
+        <boolean name="show_wifi_calling_summary_bool" value="true" />
+        <boolean name="editable_wfc_mode_bool" value="true" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="1" />
+        <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
+        <boolean name="show_4glte_for_lte_data_icon_bool" value="true" />
+        <boolean name="show_4g_for_lte_data_icon_bool" value="false" />
+        <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
+        <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="com.google.android.dialer.display_wifi_calling_button_bool" value="true" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="vt_ims_enabled" value="false" />
+        <boolean name="vt_toggle_show" value="false" />
+        <string-array name="non_roaming_operator_string_array" num="7">
+            <item value="310" />
+            <item value="311" />
+            <item value="312" />
+            <item value="313" />
+            <item value="314" />
+            <item value="315" />
+            <item value="316" />
+        </string-array>
+        <boolean name="ims.use_tel_uri_for_pidf_xml" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
+        <boolean name="sms_cell_broadcast_enabled" value="true" />
+        <int name="recipientLimit" value="20" />
+        <boolean name="carrier_default_data_roaming_enabled_bool" value="true" />
+        <boolean name="support_add_conference_participants_bool" value="true" />
+        <boolean name="support_adhoc_conference_calls_bool" value="true" />
+        <boolean name="support_conference_call_bool" value="true" />
+        <boolean name="support_ims_conference_call_bool" value="true" />
+        <boolean name="support_manage_ims_conference_call_bool" value="true" />
+        <int name="default_rtt_mode_int" value="1" />
+        <int name="default_rtt_operation_mode_int" value="1" />
+    </carrier_config>
+    <carrier_config cid="2614">
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="wfc_toggle_show" value="true" />
+        <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
+        <boolean name="show_wifi_calling_summary_bool" value="true" />
+        <boolean name="editable_wfc_mode_bool" value="true" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="1" />
+        <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
+        <boolean name="show_4glte_for_lte_data_icon_bool" value="true" />
+        <boolean name="show_4g_for_lte_data_icon_bool" value="false" />
+        <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
+        <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="com.google.android.dialer.display_wifi_calling_button_bool" value="true" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="vt_ims_enabled" value="false" />
+        <boolean name="vt_toggle_show" value="false" />
+        <string-array name="non_roaming_operator_string_array" num="7">
+            <item value="310" />
+            <item value="311" />
+            <item value="312" />
+            <item value="313" />
+            <item value="314" />
+            <item value="315" />
+            <item value="316" />
+        </string-array>
+        <boolean name="ims.use_tel_uri_for_pidf_xml" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
+        <boolean name="sms_cell_broadcast_enabled" value="true" />
+        <int name="recipientLimit" value="20" />
+        <boolean name="carrier_default_data_roaming_enabled_bool" value="true" />
+        <boolean name="support_add_conference_participants_bool" value="true" />
+        <boolean name="support_adhoc_conference_calls_bool" value="true" />
+        <boolean name="support_conference_call_bool" value="true" />
+        <boolean name="support_ims_conference_call_bool" value="true" />
+        <boolean name="support_manage_ims_conference_call_bool" value="true" />
+        <int name="default_rtt_mode_int" value="1" />
+        <int name="default_rtt_operation_mode_int" value="1" />
+    </carrier_config>
+    <carrier_config cid="2615">
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="wfc_toggle_show" value="true" />
+        <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
+        <boolean name="show_wifi_calling_summary_bool" value="true" />
+        <boolean name="editable_wfc_mode_bool" value="true" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="1" />
+        <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
+        <boolean name="show_4glte_for_lte_data_icon_bool" value="true" />
+        <boolean name="show_4g_for_lte_data_icon_bool" value="false" />
+        <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
+        <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="com.google.android.dialer.display_wifi_calling_button_bool" value="true" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="vt_ims_enabled" value="false" />
+        <boolean name="vt_toggle_show" value="false" />
+        <string-array name="non_roaming_operator_string_array" num="7">
+            <item value="310" />
+            <item value="311" />
+            <item value="312" />
+            <item value="313" />
+            <item value="314" />
+            <item value="315" />
+            <item value="316" />
+        </string-array>
+        <boolean name="ims.use_tel_uri_for_pidf_xml" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
+        <boolean name="sms_cell_broadcast_enabled" value="true" />
+        <int name="recipientLimit" value="20" />
+        <boolean name="carrier_default_data_roaming_enabled_bool" value="true" />
+        <boolean name="support_add_conference_participants_bool" value="true" />
+        <boolean name="support_adhoc_conference_calls_bool" value="true" />
+        <boolean name="support_conference_call_bool" value="true" />
+        <boolean name="support_ims_conference_call_bool" value="true" />
+        <boolean name="support_manage_ims_conference_call_bool" value="true" />
+        <int name="default_rtt_mode_int" value="1" />
+        <int name="default_rtt_operation_mode_int" value="1" />
+    </carrier_config>
+    <carrier_config cid="2616">
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="wfc_toggle_show" value="true" />
+        <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
+        <boolean name="show_wifi_calling_summary_bool" value="true" />
+        <boolean name="editable_wfc_mode_bool" value="true" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="1" />
+        <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
+        <boolean name="show_4glte_for_lte_data_icon_bool" value="true" />
+        <boolean name="show_4g_for_lte_data_icon_bool" value="false" />
+        <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
+        <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="com.google.android.dialer.display_wifi_calling_button_bool" value="true" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="vt_ims_enabled" value="false" />
+        <boolean name="vt_toggle_show" value="false" />
+        <string-array name="non_roaming_operator_string_array" num="7">
+            <item value="310" />
+            <item value="311" />
+            <item value="312" />
+            <item value="313" />
+            <item value="314" />
+            <item value="315" />
+            <item value="316" />
+        </string-array>
+        <boolean name="ims.use_tel_uri_for_pidf_xml" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
+        <boolean name="sms_cell_broadcast_enabled" value="true" />
+        <int name="recipientLimit" value="20" />
+        <boolean name="carrier_default_data_roaming_enabled_bool" value="true" />
+        <boolean name="support_add_conference_participants_bool" value="true" />
+        <boolean name="support_adhoc_conference_calls_bool" value="true" />
+        <boolean name="support_conference_call_bool" value="true" />
+        <boolean name="support_ims_conference_call_bool" value="true" />
+        <boolean name="support_manage_ims_conference_call_bool" value="true" />
+        <int name="default_rtt_mode_int" value="1" />
+        <int name="default_rtt_operation_mode_int" value="1" />
+    </carrier_config>
+    <carrier_config cid="2617">
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="wfc_toggle_show" value="true" />
+        <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
+        <boolean name="show_wifi_calling_summary_bool" value="true" />
+        <boolean name="editable_wfc_mode_bool" value="true" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="1" />
+        <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
+        <boolean name="show_4glte_for_lte_data_icon_bool" value="true" />
+        <boolean name="show_4g_for_lte_data_icon_bool" value="false" />
+        <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
+        <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="com.google.android.dialer.display_wifi_calling_button_bool" value="true" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="vt_ims_enabled" value="false" />
+        <boolean name="vt_toggle_show" value="false" />
+        <string-array name="non_roaming_operator_string_array" num="7">
+            <item value="310" />
+            <item value="311" />
+            <item value="312" />
+            <item value="313" />
+            <item value="314" />
+            <item value="315" />
+            <item value="316" />
+        </string-array>
+        <boolean name="ims.use_tel_uri_for_pidf_xml" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
+        <boolean name="sms_cell_broadcast_enabled" value="true" />
+        <int name="recipientLimit" value="20" />
+        <boolean name="carrier_default_data_roaming_enabled_bool" value="true" />
+        <boolean name="support_add_conference_participants_bool" value="true" />
+        <boolean name="support_adhoc_conference_calls_bool" value="true" />
+        <boolean name="support_conference_call_bool" value="true" />
+        <boolean name="support_ims_conference_call_bool" value="true" />
+        <boolean name="support_manage_ims_conference_call_bool" value="true" />
+        <int name="default_rtt_mode_int" value="1" />
+        <int name="default_rtt_operation_mode_int" value="1" />
+    </carrier_config>
+    <carrier_config cid="2618">
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="wfc_toggle_show" value="true" />
+        <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
+        <boolean name="show_wifi_calling_summary_bool" value="true" />
+        <boolean name="editable_wfc_mode_bool" value="true" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="1" />
+        <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
+        <boolean name="show_4glte_for_lte_data_icon_bool" value="true" />
+        <boolean name="show_4g_for_lte_data_icon_bool" value="false" />
+        <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
+        <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="com.google.android.dialer.display_wifi_calling_button_bool" value="true" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="vt_ims_enabled" value="false" />
+        <boolean name="vt_toggle_show" value="false" />
+        <string-array name="non_roaming_operator_string_array" num="7">
+            <item value="310" />
+            <item value="311" />
+            <item value="312" />
+            <item value="313" />
+            <item value="314" />
+            <item value="315" />
+            <item value="316" />
+        </string-array>
+        <boolean name="ims.use_tel_uri_for_pidf_xml" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
+        <boolean name="sms_cell_broadcast_enabled" value="true" />
+        <int name="recipientLimit" value="20" />
+        <boolean name="carrier_default_data_roaming_enabled_bool" value="true" />
+        <boolean name="support_add_conference_participants_bool" value="true" />
+        <boolean name="support_adhoc_conference_calls_bool" value="true" />
+        <boolean name="support_conference_call_bool" value="true" />
+        <boolean name="support_ims_conference_call_bool" value="true" />
+        <boolean name="support_manage_ims_conference_call_bool" value="true" />
+        <int name="default_rtt_mode_int" value="1" />
+        <int name="default_rtt_operation_mode_int" value="1" />
+    </carrier_config>
+    <carrier_config cid="2619">
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="wfc_toggle_show" value="true" />
+        <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
+        <boolean name="show_wifi_calling_summary_bool" value="true" />
+        <boolean name="editable_wfc_mode_bool" value="true" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="1" />
+        <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
+        <boolean name="show_4glte_for_lte_data_icon_bool" value="true" />
+        <boolean name="show_4g_for_lte_data_icon_bool" value="false" />
+        <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
+        <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="com.google.android.dialer.display_wifi_calling_button_bool" value="true" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="vt_ims_enabled" value="false" />
+        <boolean name="vt_toggle_show" value="false" />
+        <string-array name="non_roaming_operator_string_array" num="7">
+            <item value="310" />
+            <item value="311" />
+            <item value="312" />
+            <item value="313" />
+            <item value="314" />
+            <item value="315" />
+            <item value="316" />
+        </string-array>
+        <boolean name="ims.use_tel_uri_for_pidf_xml" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
+        <boolean name="sms_cell_broadcast_enabled" value="true" />
+        <int name="recipientLimit" value="20" />
+        <boolean name="carrier_default_data_roaming_enabled_bool" value="true" />
+        <boolean name="support_add_conference_participants_bool" value="true" />
+        <boolean name="support_adhoc_conference_calls_bool" value="true" />
+        <boolean name="support_conference_call_bool" value="true" />
+        <boolean name="support_ims_conference_call_bool" value="true" />
+        <boolean name="support_manage_ims_conference_call_bool" value="true" />
+        <int name="default_rtt_mode_int" value="1" />
+        <int name="default_rtt_operation_mode_int" value="1" />
+    </carrier_config>
+    <carrier_config cid="2620">
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="wfc_toggle_show" value="true" />
+        <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
+        <boolean name="show_wifi_calling_summary_bool" value="true" />
+        <boolean name="editable_wfc_mode_bool" value="true" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="1" />
+        <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
+        <boolean name="show_4glte_for_lte_data_icon_bool" value="true" />
+        <boolean name="show_4g_for_lte_data_icon_bool" value="false" />
+        <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
+        <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="com.google.android.dialer.display_wifi_calling_button_bool" value="true" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="vt_ims_enabled" value="false" />
+        <boolean name="vt_toggle_show" value="false" />
+        <string-array name="non_roaming_operator_string_array" num="7">
+            <item value="310" />
+            <item value="311" />
+            <item value="312" />
+            <item value="313" />
+            <item value="314" />
+            <item value="315" />
+            <item value="316" />
+        </string-array>
+        <boolean name="ims.use_tel_uri_for_pidf_xml" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
+        <boolean name="sms_cell_broadcast_enabled" value="true" />
+        <int name="recipientLimit" value="20" />
+        <boolean name="carrier_default_data_roaming_enabled_bool" value="true" />
+        <boolean name="support_add_conference_participants_bool" value="true" />
+        <boolean name="support_adhoc_conference_calls_bool" value="true" />
+        <boolean name="support_conference_call_bool" value="true" />
+        <boolean name="support_ims_conference_call_bool" value="true" />
+        <boolean name="support_manage_ims_conference_call_bool" value="true" />
+        <int name="default_rtt_mode_int" value="1" />
+        <int name="default_rtt_operation_mode_int" value="1" />
+    </carrier_config>
+    <carrier_config cid="2621">
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="wfc_toggle_show" value="true" />
+        <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
+        <boolean name="show_wifi_calling_summary_bool" value="true" />
+        <boolean name="editable_wfc_mode_bool" value="true" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="1" />
+        <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
+        <boolean name="show_4glte_for_lte_data_icon_bool" value="true" />
+        <boolean name="show_4g_for_lte_data_icon_bool" value="false" />
+        <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
+        <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="com.google.android.dialer.display_wifi_calling_button_bool" value="true" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="vt_ims_enabled" value="false" />
+        <boolean name="vt_toggle_show" value="false" />
+        <string-array name="non_roaming_operator_string_array" num="7">
+            <item value="310" />
+            <item value="311" />
+            <item value="312" />
+            <item value="313" />
+            <item value="314" />
+            <item value="315" />
+            <item value="316" />
+        </string-array>
+        <boolean name="ims.use_tel_uri_for_pidf_xml" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
+        <boolean name="sms_cell_broadcast_enabled" value="true" />
+        <int name="recipientLimit" value="20" />
+        <boolean name="carrier_default_data_roaming_enabled_bool" value="true" />
+        <boolean name="support_add_conference_participants_bool" value="true" />
+        <boolean name="support_adhoc_conference_calls_bool" value="true" />
+        <boolean name="support_conference_call_bool" value="true" />
+        <boolean name="support_ims_conference_call_bool" value="true" />
+        <boolean name="support_manage_ims_conference_call_bool" value="true" />
+        <int name="default_rtt_mode_int" value="1" />
+        <int name="default_rtt_operation_mode_int" value="1" />
+    </carrier_config>
+    <carrier_config cid="2622">
+        <boolean name="carrier_wfc_ims_available_bool" value="true" />
+        <boolean name="wfc_toggle_show" value="true" />
+        <boolean name="show_wifi_calling_icon_in_status_bar_bool" value="true" />
+        <boolean name="show_wifi_calling_summary_bool" value="true" />
+        <boolean name="editable_wfc_mode_bool" value="true" />
+        <boolean name="editable_wfc_roaming_mode_bool" value="true" />
+        <int name="carrier_default_wfc_ims_mode_int" value="1" />
+        <int name="carrier_default_wfc_ims_roaming_mode_int" value="1" />
+        <boolean name="show_4glte_for_lte_data_icon_bool" value="true" />
+        <boolean name="show_4g_for_lte_data_icon_bool" value="false" />
+        <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
+        <boolean name="sms_ims_enabled" value="true" />
+        <boolean name="com.google.android.dialer.display_wifi_calling_button_bool" value="true" />
+        <boolean name="carrier_vt_available_bool" value="false" />
+        <boolean name="vt_ims_enabled" value="false" />
+        <boolean name="vt_toggle_show" value="false" />
+        <string-array name="non_roaming_operator_string_array" num="7">
+            <item value="310" />
+            <item value="311" />
+            <item value="312" />
+            <item value="313" />
+            <item value="314" />
+            <item value="315" />
+            <item value="316" />
+        </string-array>
+        <boolean name="ims.use_tel_uri_for_pidf_xml" value="true" />
+        <boolean name="carrier_use_ims_first_for_emergency_bool" value="true" />
+        <boolean name="sms_cell_broadcast_enabled" value="true" />
+        <int name="recipientLimit" value="20" />
+        <boolean name="carrier_default_data_roaming_enabled_bool" value="true" />
+        <boolean name="support_add_conference_participants_bool" value="true" />
+        <boolean name="support_adhoc_conference_calls_bool" value="true" />
+        <boolean name="support_conference_call_bool" value="true" />
+        <boolean name="support_ims_conference_call_bool" value="true" />
+        <boolean name="support_manage_ims_conference_call_bool" value="true" />
+        <int name="default_rtt_mode_int" value="1" />
+        <int name="default_rtt_operation_mode_int" value="1" />
     </carrier_config>
     <carrier_config cid="762">
         <boolean name="carrier_supports_ss_over_ut_bool" value="true" />
