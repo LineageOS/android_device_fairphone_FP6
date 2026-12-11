@@ -26,6 +26,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "76d0b0f1_ed2d32f3",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 38991
+      },
+      "writtenOn": "2026-12-11T14:54:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "345c35cb_503262fc",
+      "range": {
+        "startLine": 13,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 55
+      },
+      "revId": "906859da9d6213dd71319c8c930a4a0b692bd242",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "72a0202b_a2cc301e",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
@@ -89,6 +113,30 @@
       "writtenOn": "2026-12-10T10:04:03Z",
       "side": 1,
       "message": "Should add something like \"SPDX-FileCopyrightText: The LineageOS Project\"",
+      "range": {
+        "startLine": 2,
+        "startChar": 0,
+        "endLine": 2,
+        "endChar": 38
+      },
+      "revId": "906859da9d6213dd71319c8c930a4a0b692bd242",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "07606b92_0e3265fa",
+        "filename": "KeyHandler/src/org/lineageos/settings/device/SwitchStateTracker.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 38991
+      },
+      "writtenOn": "2026-12-11T14:54:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "87c62f0f_d789883b",
       "range": {
         "startLine": 2,
         "startChar": 0,
