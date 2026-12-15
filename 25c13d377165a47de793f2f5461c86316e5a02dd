@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "57507326_d90d1c90",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-12-15T19:26:10Z",
+      "side": 1,
+      "message": "Matches what we already did for other devices when converting GPS stack to blueprint. Not sure how this didn\u0027t fail before, I guess nothing links against this on this device.",
+      "revId": "25c13d377165a47de793f2f5461c86316e5a02dd",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
