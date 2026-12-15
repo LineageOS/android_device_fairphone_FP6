@@ -52,6 +52,23 @@
       "parentUuid": "fddcc234_fb8bdd8f",
       "revId": "7a2faaab5cd877c3bf5d72723e0874ec24699b1c",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4e958209_4bae0f1e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29415
+      },
+      "writtenOn": "2026-12-15T02:01:05Z",
+      "side": 1,
+      "message": "Actually, this fails on 6.1. It can launch protected VMs, but CompOsSigningHostTest#checkFileCreationTimeAfterVmStartAndBeforeReboot fails. This test passed on 6.12 earlier, so need to investigate.",
+      "revId": "7a2faaab5cd877c3bf5d72723e0874ec24699b1c",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
