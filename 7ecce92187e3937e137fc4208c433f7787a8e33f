@@ -16,6 +16,24 @@
       "message": "I\u0027m pretty sure ueventd didn\u0027t work and this was broken, that\u0027s why it was in init",
       "revId": "7ecce92187e3937e137fc4208c433f7787a8e33f",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c52c6b09_ad0ad0b0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29415
+      },
+      "writtenOn": "2026-12-15T13:46:43Z",
+      "side": 1,
+      "message": "Looks to set the permissions correctly, maybe that had to do with the probe delay on the touch driver? This change is also removing the 20 second wait on touchscreen being up, which holds up entire boot, including power HAL. Without the delay don\u0027t need the wait, and module will be loaded far sooner than HAL is up.\n\nFP6:/ # ls -lZ /sys/bus/spi/devices/spi0.0/gesture_wakeup\n-rw-rw---- 1 system system u:object_r:fp_mmitest_sysfs:s0  4096 2026-12-15 08:35 /sys/bus/spi/devices/spi0.0/gesture_wakeup\n\nhttps://review.lineageos.org/c/LineageOS/android_kernel_fairphone_sm7635-modules/+/501464\n\nTested tap after this, and it works. Though, it\u0027s single tap not double tap, mismatch from what settings says this should be.",
+      "parentUuid": "dfa6ad1b_9c722994",
+      "revId": "7ecce92187e3937e137fc4208c433f7787a8e33f",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
