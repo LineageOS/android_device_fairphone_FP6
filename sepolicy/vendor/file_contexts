@@ -13,6 +13,7 @@
 /sys/class/debug_ois/oisops                                     u:object_r:fp_mmitest_sysfs:s0
 /sys/class/debug_ois/oisreg                                     u:object_r:fp_mmitest_sysfs:s0
 /(vendor|system/vendor)/bin/hw/cameraalgoservice                u:object_r:hal_algoservice_default_exec:s0
+/data/vendor/algoservice(/.*)?                                  u:object_r:hal_algoservice_data_file:s0
 /data/vendor/camera_dump(/.*)?                                  u:object_r:vendor_camera_dump_file:s0
 /vendor/lib(64)?/libTclImage_ImageEngine\.so                    u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/libc\+\+_shared\.so                            u:object_r:same_process_hal_file:s0
