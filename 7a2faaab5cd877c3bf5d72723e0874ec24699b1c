@@ -16,6 +16,24 @@
       "message": "Could we apply the CLO commit (Example from parrot https://review.lineageos.org/c/LineageOS/android_device_motorola_sm6475-common/+/509449)",
       "revId": "7a2faaab5cd877c3bf5d72723e0874ec24699b1c",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fddcc234_fb8bdd8f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29415
+      },
+      "writtenOn": "2026-12-15T01:48:17Z",
+      "side": 1,
+      "message": "Volcano shipped with support for this, this is more a revert of a change Fairphone made to their tree than adding support from the getgo, but can yes",
+      "parentUuid": "5d62050e_54f02499",
+      "revId": "7a2faaab5cd877c3bf5d72723e0874ec24699b1c",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
