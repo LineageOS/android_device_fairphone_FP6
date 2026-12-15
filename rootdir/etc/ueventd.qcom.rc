@@ -627,3 +627,6 @@ subsystem mem_buf_vm
 
 # Hall status
 /sys/devices/virtual/hall_switch/soc:hall_1/hall_status   0660    system  system
+
+# Touchscreen
+/sys/devices/platform/soc/ac0000.qcom,qupv3_0_geni_se/a80000.spi/spi_master/spi0/spi0.0   gesture_wakeup   0660   system   system
