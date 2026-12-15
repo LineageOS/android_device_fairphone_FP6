@@ -18,6 +18,9 @@ allow hal_algoservice_default gpu_device:chr_file rw_file_perms;
 allow hal_algoservice_default ion_device:chr_file r_file_perms;
 allow hal_algoservice_default dmabuf_system_heap_device:chr_file r_file_perms;
 
+allow hal_algoservice_default hal_algoservice_data_file:dir create_dir_perms;
+allow hal_algoservice_default hal_algoservice_data_file:file create_file_perms;
+
 allow hal_algoservice_default vendor_camera_dump_file:dir create_dir_perms;
 allow hal_algoservice_default vendor_camera_dump_file:file create_file_perms;
 
