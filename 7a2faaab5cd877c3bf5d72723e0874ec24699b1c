@@ -34,6 +34,24 @@
       "parentUuid": "5d62050e_54f02499",
       "revId": "7a2faaab5cd877c3bf5d72723e0874ec24699b1c",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7bebc9c2_e2bda069",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-12-15T01:55:09Z",
+      "side": 1,
+      "message": "Alright, no need to pick the CLO change then.",
+      "parentUuid": "fddcc234_fb8bdd8f",
+      "revId": "7a2faaab5cd877c3bf5d72723e0874ec24699b1c",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
