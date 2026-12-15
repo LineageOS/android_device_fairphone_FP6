@@ -1,4 +1,5 @@
 # Camera
+type hal_algoservice_data_file, file_type, data_file_type;
 type vendor_camera_dump_file, file_type, data_file_type;
 type persist_camera_file, file_type;
 type fp_mmitest_sysfs, fs_type, sysfs_type;
