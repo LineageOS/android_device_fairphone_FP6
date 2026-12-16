@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4e098a7_077b500c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29415
+      },
+      "writtenOn": "2026-12-16T03:19:33Z",
+      "side": 1,
+      "message": "Works after https://review.lineageos.org/c/LineageOS/android_kernel_fairphone_sm7635-devicetrees/+/520681",
+      "revId": "24bd4aadeb3ea2f217966384c028789f2e39a72d",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
