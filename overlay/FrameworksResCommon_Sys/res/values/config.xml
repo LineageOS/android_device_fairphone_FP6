@@ -36,9 +36,6 @@
     <!-- Default strength, in percentage, of bright color reduction when activated. -->
     <integer name="config_reduceBrightColorsStrengthDefault">40</integer>
 
-    <!-- Maximum strength, in percentage, supported by bright color reduction. -->
-    <integer name="config_reduceBrightColorsStrengthMax">50</integer>
-
     <!-- Indicate available ColorDisplayManager.COLOR_MODE_xxx. -->
     <integer-array name="config_availableColorModes">
         <item>0</item>
