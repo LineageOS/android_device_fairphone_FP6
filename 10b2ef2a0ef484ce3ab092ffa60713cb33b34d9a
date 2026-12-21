@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc8d88dd_48d43bdc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 37990
+      },
+      "writtenOn": "2026-12-21T17:13:00Z",
+      "side": 1,
+      "message": "Note that there are more issues with mic audio but they come from FP with no source available, I added details here: https://github.com/LineageOS/issues/issues/1425",
+      "revId": "10b2ef2a0ef484ce3ab092ffa60713cb33b34d9a",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
