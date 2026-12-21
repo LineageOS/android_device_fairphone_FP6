@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5cd34e0_16255a99",
+        "filename": "properties/system_ext.prop",
+        "patchSetId": 5
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 21290
+      },
+      "writtenOn": "2026-12-21T20:45:03Z",
+      "side": 1,
+      "message": "https://git.codelinaro.org/clo/la/platform/vendor/qcom-opensource/bluetooth/-/commit/2f7d9e011ed1c06d62a14f5413063bd30f9bcb67",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 6,
+        "endChar": 44
+      },
+      "revId": "c039b8a3459e70483838b49ad6404005dfec76d5",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
