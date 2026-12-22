@@ -96,6 +96,10 @@
         </lpm_supported_streams>
     </config_lpm>
     <config_gapless key="gapless_supported" value="1"/>
+    <calibration_key name="speaker_mode" key="0xE8000000" devices="PAL_DEVICE_OUT_SPEAKER">
+        <calibration_value name="voice" value="2" streams="PAL_STREAM_VOICE_CALL|PAL_STREAM_VOIP_RX"/>
+        <calibration_value name="music" value="1"/>
+    </calibration_key>
     <bt_codecs>
         <codec codec_format="CODEC_TYPE_AAC" codec_type="enc|dec" codec_library="lib_bt_bundle.so" />
         <codec codec_format="CODEC_TYPE_SBC" codec_type="enc|dec" codec_library="lib_bt_bundle.so" />
@@ -976,7 +980,8 @@
             <samplerate>48000</samplerate>
             <bit_width>32</bit_width>
             <snd_device_name>speaker</snd_device_name>
-            <speaker_protection_enabled>0</speaker_protection_enabled>
+            <speaker_protection_enabled>1</speaker_protection_enabled>
+            <speaker_protection_type>awinic</speaker_protection_type>
             <fractional_sr>0</fractional_sr>
             <!-- To enable external EC reference the flag extec_ref_enabled must be added as 1 -->
             <ext_ec_ref_enabled>0</ext_ec_ref_enabled>
