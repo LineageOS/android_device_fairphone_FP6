@@ -16,6 +16,23 @@
       "message": "Needs https://review.lineageos.org/c/LineageOS/android_device_fairphone_FP6/+/523795",
       "revId": "00d520f1793c3f45bd4ada202f7adda8b0eb09ab",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "127535d0_9be30297",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29415
+      },
+      "writtenOn": "2026-12-23T20:06:47Z",
+      "side": 1,
+      "message": "Wrong link: https://review.lineageos.org/c/LineageOS/android_vendor_qcom_opensource_arpal-lx/+/523653",
+      "revId": "00d520f1793c3f45bd4ada202f7adda8b0eb09ab",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
