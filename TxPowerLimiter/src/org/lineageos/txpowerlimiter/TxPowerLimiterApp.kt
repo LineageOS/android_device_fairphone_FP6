@@ -18,6 +18,8 @@ import android.net.wifi.WifiManager
 import android.os.Handler
 import android.os.HandlerExecutor
 import android.os.HandlerThread
+import android.telephony.AccessNetworkConstants.NgranBands
+import android.telephony.PhysicalChannelConfig
 import android.telephony.TelephonyCallback
 import android.telephony.TelephonyManager
 import android.util.Log
@@ -37,16 +39,36 @@ class TxPowerLimiterApp : Application(), QcRilHookCallback {
 
     private lateinit var qcRilHook: QcRilHook
 
+    private var isHacBandInUse = false
+    private var maxPowerState = MAX_POWER_DEFAULT
+
     private val broadcastReceiver =
         object : BroadcastReceiver() {
             override fun onReceive(context: Context, intent: Intent) = updateState()
         }
 
     private val telephonyCallback =
-        object : TelephonyCallback(), TelephonyCallback.RadioPowerStateListener {
+        object :
+            TelephonyCallback(),
+            TelephonyCallback.PhysicalChannelConfigListener,
+            TelephonyCallback.RadioPowerStateListener {
+            override fun onPhysicalChannelConfigChanged(configs: List<PhysicalChannelConfig>) {
+                val hacBandInUse =
+                    configs.any {
+                        it.networkType == TelephonyManager.NETWORK_TYPE_NR && it.band in HAC_BANDS
+                    }
+                if (isHacBandInUse != hacBandInUse) {
+                    isHacBandInUse = hacBandInUse
+                    updateMaxPowerState()
+                }
+            }
+
             override fun onRadioPowerStateChanged(state: Int) {
                 if (state == TelephonyManager.RADIO_POWER_ON) {
                     updateState()
+                } else if (state == TelephonyManager.RADIO_POWER_UNAVAILABLE) {
+                    isHacBandInUse = false
+                    maxPowerState = MAX_POWER_DEFAULT
                 }
             }
         }
@@ -100,6 +122,30 @@ class TxPowerLimiterApp : Application(), QcRilHookCallback {
         qcRilHook.sendQcRilHookMsg(QCRIL_EVT_HOOK_SET_TRANSMIT_POWER, payload).exception?.let {
             Log.e(TAG, "Failed to set state $state", it)
         }
+
+        updateMaxPowerState()
+    }
+
+    private fun updateMaxPowerState() {
+        val state =
+            if (isEarpieceInUse() && isHacBandInUse) MAX_POWER_LIMITED else MAX_POWER_DEFAULT
+        if (state == MAX_POWER_DEFAULT && maxPowerState == MAX_POWER_DEFAULT) {
+            return
+        }
+
+        Log.d(TAG, "Setting max power state $state")
+        val payload =
+            ByteBuffer.allocate(3 * Int.SIZE_BYTES)
+                .order(ByteOrder.nativeOrder())
+                .putInt(RIL_SUB_CMD_INT32_MAX_POWER_STATE)
+                .putInt(Int.SIZE_BYTES)
+                .putInt(state)
+                .array()
+        qcRilHook.sendQcRilHookMsg(QCRIL_EVT_HOOK_SET_INT32_VAL_MODE, payload).exception?.let {
+            Log.e(TAG, "Failed to set max power state $state", it)
+            return
+        }
+        maxPowerState = state
     }
 
     private fun isEarpieceInUse() =
@@ -111,12 +157,19 @@ class TxPowerLimiterApp : Application(), QcRilHookCallback {
 
         private const val QCRILHOOK_BASE = 0x80000
         private const val QCRIL_EVT_HOOK_SET_TRANSMIT_POWER = QCRILHOOK_BASE + 201
+        private const val QCRIL_EVT_HOOK_SET_INT32_VAL_MODE = QCRILHOOK_BASE + 2105
+
+        private const val RIL_SUB_CMD_INT32_MAX_POWER_STATE = 2027
 
         private const val STATE_HOTSPOT = 1 shl 0
         private const val STATE_EARPIECE = 1 shl 1
         private const val STATE_WIFI_BT = 1 shl 2
 
+        private const val MAX_POWER_DEFAULT = 0
+        private const val MAX_POWER_LIMITED = 1
+
         private val CALL_MODES =
             setOf(AudioManager.MODE_IN_CALL, AudioManager.MODE_IN_COMMUNICATION)
+        private val HAC_BANDS = setOf(NgranBands.BAND_41, NgranBands.BAND_77, NgranBands.BAND_78)
     }
 }
