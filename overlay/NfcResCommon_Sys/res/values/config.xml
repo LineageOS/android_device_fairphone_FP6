@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <bool name="nfcc_always_on_allowed">true</bool>
+
+    <bool name="enable_reader_option_support">true</bool>
+
+    <bool name="enable_service_for_category_other">true</bool>
+
+    <integer name="toast_debounce_time_ms">2000</integer>
+
+    <integer name="unknown_tag_polling_delay">2200</integer>
+
+    <integer name="unknown_tag_polling_delay_long">2200</integer>
+
+    <!-- Set true if Secure NFC functionality supported for all SKUs -->
+    <bool name="enable_secure_nfc_support">true</bool>
+
+    <!-- NFC Antenna Location API -->
+    <integer name="device_width">68</integer>
+    <integer name="device_height">146</integer>
+    <integer-array name="antenna_x">
+        <item>34</item>
+    </integer-array>
+    <integer-array name="antenna_y">
+        <item>48</item>
+    </integer-array>
+
+    <!-- Enable EUICC support for offhost card emulation -->
+    <bool name="enable_euicc_support">true</bool>
+</resources>
