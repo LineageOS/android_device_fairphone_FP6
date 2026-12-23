@@ -1,0 +1,25 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_app {
+    name: "TxPowerLimiter",
+    certificate: "platform",
+    enforce_uses_libs: false,
+    libs: [
+        "qcrilhook-stubs",
+        "qti-telephony-utils",
+    ],
+    platform_apis: true,
+    srcs: ["src/**/*.kt"],
+    system_ext_specific: true,
+}
+
+java_library {
+    name: "qcrilhook-stubs",
+    libs: ["qti-telephony-utils"],
+    platform_apis: true,
+    srcs: ["stubs/**/*.java"],
+    system_ext_specific: true,
+}
