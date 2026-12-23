@@ -1,0 +1,8 @@
+type vendor_wlan_bdf, domain;
+type vendor_wlan_bdf_exec, exec_type, vendor_file_type, file_type;
+
+domain_auto_trans(ueventd, vendor_wlan_bdf_exec, vendor_wlan_bdf)
+
+allow vendor_wlan_bdf ueventd:fd use;
+allow vendor_wlan_bdf ueventd:unix_stream_socket { read write getattr ioctl };
+allow vendor_wlan_bdf { vendor_shell_exec vendor_toolbox_exec }:file rx_file_perms;
