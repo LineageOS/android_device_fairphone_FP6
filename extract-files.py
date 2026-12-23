@@ -222,6 +222,71 @@ blob_fixups: blob_fixups_user_type = {
         .sig_replace('87 08 00 94', '1F 20 03 D5'),
     'vendor/lib64/libqcodec2_core.so': blob_fixup()
         .add_needed('libcodec2_shim.so'),
+    'vendor/lib64/libqmiservices.so': blob_fixup()
+        # Requests, {message, layout, max size}
+        .sig_replace(
+            # Before
+            '72 01 28 02 10 00 '  # last QCOM entry, 552
+            '00 60 11 02 10 00 '  # GET_INT8_VAL, 529
+            '01 60 13 02 10 00 '  # GET_INT16_VAL, 531
+            '02 60 15 02 10 00 '  # GET_INT32_VAL, 533
+            '03 60 17 02 10 00 '  # SET_INT8_VAL, 535
+            '04 60 19 02 11 00 '  # SET_INT16_VAL, 537
+            '05 60 1B 02 13 00 '  # SET_INT32_VAL, 539
+            '06 60 1D 02 10 00 '  # GET_STRING_VAL, 541
+            '07 60 1F 02 10 00 '  # GET_DB_INT_VAL, 543
+            '08 60 21 02 10 00 '  # GET_DB_STRING_VAL, 545
+            '09 60 23 02 C8 00 '  # SET_STRING_VAL, 547
+            '0A 60 25 02 20 00 '  # SET_DB_INT_VAL, 549
+            '0B 60 27 02 C8 00',  # SET_DB_STRING_VAL, 551
+
+            # After
+            '72 01 28 02 10 00 '  # last QCOM entry, 552
+            '00 60 2A 02 10 00 '  # GET_INT8_VAL, 554
+            '01 60 2C 02 10 00 '  # GET_INT16_VAL, 556
+            '02 60 2E 02 10 00 '  # GET_INT32_VAL, 558
+            '03 60 30 02 10 00 '  # SET_INT8_VAL, 560
+            '04 60 32 02 11 00 '  # SET_INT16_VAL, 562
+            '05 60 34 02 13 00 '  # SET_INT32_VAL, 564
+            '06 60 36 02 10 00 '  # GET_STRING_VAL, 566
+            '07 60 38 02 10 00 '  # GET_DB_INT_VAL, 568
+            '08 60 3A 02 10 00 '  # GET_DB_STRING_VAL, 570
+            '09 60 3C 02 C8 00 '  # SET_STRING_VAL, 572
+            '0A 60 3E 02 20 00 '  # SET_DB_INT_VAL, 574
+            '0B 60 40 02 C8 00',  # SET_DB_STRING_VAL, 576
+        )
+        # Responses, {message, layout, max size}
+        .sig_replace(
+            # Before
+            '72 01 29 02 07 00 '  # last QCOM entry, 553
+            '00 60 12 02 10 00 '  # GET_INT8_VAL, 530
+            '01 60 14 02 10 00 '  # GET_INT16_VAL, 532
+            '02 60 16 02 10 00 '  # GET_INT32_VAL, 534
+            '03 60 18 02 07 00 '  # SET_INT8_VAL, 536
+            '04 60 1A 02 07 00 '  # SET_INT16_VAL, 538
+            '05 60 1C 02 07 00 '  # SET_INT32_VAL, 540
+            '06 60 1E 02 C8 00 '  # GET_STRING_VAL, 542
+            '07 60 20 02 20 00 '  # GET_DB_INT_VAL, 544
+            '08 60 22 02 C8 00 '  # GET_DB_STRING_VAL, 546
+            '09 60 24 02 10 00 '  # SET_STRING_VAL, 548
+            '0A 60 26 02 10 00 '  # SET_DB_INT_VAL, 550
+            '0B 60 28 02 10 00',  # SET_DB_STRING_VAL, 552
+
+            # After
+            '72 01 29 02 07 00 '  # last QCOM entry, 553
+            '00 60 2B 02 10 00 '  # GET_INT8_VAL, 555
+            '01 60 2D 02 10 00 '  # GET_INT16_VAL, 557
+            '02 60 2F 02 10 00 '  # GET_INT32_VAL, 559
+            '03 60 31 02 07 00 '  # SET_INT8_VAL, 561
+            '04 60 33 02 07 00 '  # SET_INT16_VAL, 563
+            '05 60 35 02 07 00 '  # SET_INT32_VAL, 565
+            '06 60 37 02 C8 00 '  # GET_STRING_VAL, 567
+            '07 60 39 02 20 00 '  # GET_DB_INT_VAL, 569
+            '08 60 3B 02 C8 00 '  # GET_DB_STRING_VAL, 571
+            '09 60 3D 02 10 00 '  # SET_STRING_VAL, 573
+            '0A 60 3F 02 10 00 '  # SET_DB_INT_VAL, 575
+            '0B 60 41 02 10 00',  # SET_DB_STRING_VAL, 577
+        ),
     'vendor/lib64/vendor.libdpmframework.so': blob_fixup()
         .add_needed('libbinder_shim.so')
         .add_needed('libhidlbase_shim.so'),
