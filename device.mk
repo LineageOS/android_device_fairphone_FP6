@@ -300,6 +300,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     CarrierConfigResCommon_Sys \
     FrameworksResCommon_Sys \
+    NfcResCommon_Sys \
     SettingsResCommon_Sys \
     SystemUIResCommon_Sys \
     TelephonyResCommon_Sys \
