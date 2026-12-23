@@ -16,6 +16,23 @@
       "message": "Needs https://review.lineageos.org/c/LineageOS/android_kernel_fairphone_sm7635-modules/+/523854",
       "revId": "00a3d81b06c570cdbc17e6cdcf1e2ed6b2ff6970",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "12b8ad7c_52997e3e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29415
+      },
+      "writtenOn": "2026-12-23T20:33:12Z",
+      "side": 1,
+      "message": "https://review.lineageos.org/c/LineageOS/android_kernel_qcom_sm8650-modules/+/523862",
+      "revId": "00a3d81b06c570cdbc17e6cdcf1e2ed6b2ff6970",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
