@@ -305,6 +305,7 @@ PRODUCT_PACKAGES += \
     FrameworksResTarget_Vendor \
     SettingsProviderResCommon \
     SettingsProviderResGen6Plus \
+    SettingsResGen6Plus \
     WifiResTarget \
 
 PRODUCT_PACKAGES += \
