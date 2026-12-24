@@ -22,6 +22,30 @@
       },
       "revId": "c039b8a3459e70483838b49ad6404005dfec76d5",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed659809_0b595346",
+        "filename": "properties/system_ext.prop",
+        "patchSetId": 5
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 29415
+      },
+      "writtenOn": "2026-12-24T00:29:24Z",
+      "side": 1,
+      "message": "https://review.lineageos.org/c/LineageOS/android_device_fairphone_FP6/+/523931",
+      "parentUuid": "c5cd34e0_16255a99",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 6,
+        "endChar": 44
+      },
+      "revId": "c039b8a3459e70483838b49ad6404005dfec76d5",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
