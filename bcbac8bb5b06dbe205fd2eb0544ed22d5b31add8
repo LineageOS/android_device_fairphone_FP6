@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e45f87a6_bda6962d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 39153
+      },
+      "writtenOn": "2026-12-25T11:07:26Z",
+      "side": 1,
+      "message": "Hello,\nThis change should allow accessing the full resolution (50MP) of the FP6 main camera, while not changing the default one (12.5MP).\nIt\u0027s based on the modification done on DiamaneOS that sets the same property claiming it allows for 50 MP (only claims JPEG, RAW is unknown). I haven\u0027t been able to test it myself, so I\u0027m searching for people willing to do it (thank you very much in advance).\n\nApps needs to explicitly support it tho (Aperture doesn\u0027t), some that should do currently :\n * DiamaneOS Camera (no release, needs to be built manually)\n * PhotonCamera\n * Google\u0027s Camera2 RAW sample\n * ProShot (paid, only in RAW mode)\n\n### Commands that allows testing the capabilities :\n```bash\n# Should return 1\nadb shell getprop persist.vendor.camera.capability_ultrahigh\n# Returns all available resolutions and search for the max one (should settle if RAW works too)\nadb shell dumpsys media.camera \u003e camera.txt\ngrep -E \"ULTRA_HIGH_RESOLUTION_SENSOR|availableStreamConfigurationsMaximumResolution \\(\" camera.txt\n```\n\nThank you for your time reading this !\n*Disclaimer : human written, investigation LLM assisted*",
+      "revId": "bcbac8bb5b06dbe205fd2eb0544ed22d5b31add8",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
