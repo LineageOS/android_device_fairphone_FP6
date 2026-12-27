@@ -16,6 +16,23 @@
       "message": "Changed the tag",
       "revId": "40704a8be54d9fa7f23148f2a7537c5d155f14ce",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5a8e001a_08f59ce7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 39153
+      },
+      "writtenOn": "2026-12-27T13:34:28Z",
+      "side": 1,
+      "message": "Tested on my FP6 with LineageOS 24.0 (20261221) by setting the property by hand.\nThe results are mixed :\n * The property does make the camera advertise 8192x6144. It also allows a 6208x4672 mode on the front camera\n * LineageOS\u0027s camera app and others opens fine with the setting set, but of course most of them don\u0027t support using the 50MP mode\n * Setting the property alone will most of the time give \"50 MP\" photos that are just upscaled from 12.5 MP : in 12.5MP mode the sensor uses 4 pixels for binning. In 50MP mode, it will use binning too if there is not a lot of light.\n * Raising debug.camera.remosaicthresh.adrcgain (above the default 2.2) does seem to help to make the sensor actually go in the right resolution most of the time in daylight.\n * By decompiling and testing it, I confirmed this is actually how the official Fairphone Camera\u0027s high resolution mode on official OS behaves : in low light it only gives an upscale from 12.5MP and when the sensor has enough light it captures an actual 50MP. Either way the difference is barely noticeable, too noisy to make any visible difference in any scenario I was able to test. The app uses YUV 8192x6144 but RAW10 works too (RAW16 returns a white image).\n \nMy take : adding the flag does not cost a lot, it would allow apps to access it (including being able to run the official app installed as a privileged app). Real added benefits are slim, if relevant at all. I\u0027ll leave it to the usual contributors here to decide if it\u0027s worth adding anyway",
+      "revId": "40704a8be54d9fa7f23148f2a7537c5d155f14ce",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
