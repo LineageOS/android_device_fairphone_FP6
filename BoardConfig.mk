@@ -202,8 +202,8 @@ TARGET_USERIMAGES_USE_F2FS := true
 ENABLE_VENDOR_RIL_SERVICE := true
 
 # Security patch level
-BOOT_SECURITY_PATCH := 2026-10-05
-VENDOR_SECURITY_PATCH := $(BOOT_SECURITY_PATCH)
+BOOT_SECURITY_PATCH := 2026-12-05
+VENDOR_SECURITY_PATCH := 2026-10-05
 
 # Sepolicy
 include device/qcom/sepolicy_vndr/SEPolicy.mk
@@ -225,7 +225,7 @@ AVB_CUSTOM_KEY_PATH := external/avb/test/data/testkey_rsa4096.pem
 endif
 
 ifneq ($(WITH_AVB),true)
-BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += --flags 3
+BOARD_AVB_MAKE_VBMETA_IMAGE_ARGS += --set_hashtree_disabled_flag
 endif
 
 BOARD_AVB_RECOVERY_ALGORITHM := $(AVB_CUSTOM_ALGORITHM)
