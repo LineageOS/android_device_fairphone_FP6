@@ -70,6 +70,30 @@
       },
       "revId": "e5c6553067717fbc83662a717d9124fa9c62be75",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7fdf5abc_c39b5e12",
+        "filename": "KeyHandler/src/org/lineageos/settings/device/KeyHandler.kt",
+        "patchSetId": 1
+      },
+      "lineNbr": 238,
+      "author": {
+        "id": 39153
+      },
+      "writtenOn": "2026-12-28T14:30:45Z",
+      "side": 1,
+      "message": "```suggestion\n                .firstOrNull { it.activityInfo.packageName in MOMENTS_PACKAGES }\n```\nOnly lets the known Moments apps become the home app",
+      "parentUuid": "6940a3a3_d8d1b867",
+      "range": {
+        "startLine": 238,
+        "startChar": 17,
+        "endLine": 238,
+        "endChar": 28
+      },
+      "revId": "e5c6553067717fbc83662a717d9124fa9c62be75",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }

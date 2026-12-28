@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e828e32c_a27801e7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 39153
+      },
+      "writtenOn": "2026-12-28T14:30:45Z",
+      "side": 1,
+      "message": "Tested on my FP6, working decently well,\nOther than the suggested edits :\n * With swipe navigation, when spamming the home up gesture, the old launcher flashes on screen and sometimes even sticks (visible and usable), even tho Moments is on. It\u0027s probably related to the fact that the Moments app has the `windowIsTranslucent` tag for its turn on animation which causes some kind of conflict with the animation). It happens also when Moments is just set as a regular home launcher even without this change (I can\u0027t get it to stick tho, but it flashes the same way), so it\u0027s more likely not a bug caused by this. I couldn\u0027t find a way to fix it, neither Claude.\n * I agree with the fact that ideally it would be better to have a general change to allow user customization (airplane mode, launch an app...), but this is more a general LOS thing than something that should be made on the FP6 branch in my opinion because other phones have a DND switch (like Oneplus). Also, this one is very specific and I don\u0027t see any other way to implement it than just making this change (a simple generic \"open an app\" on slide wouldn\u0027t be able to change the home app).",
+      "revId": "c593acd6dfd6174b5422adc6aa4da49755488c48",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "87777765_d4f31428",
+        "filename": "KeyHandler/src/org/lineageos/settings/device/KeyHandler.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 250,
+      "author": {
+        "id": 39153
+      },
+      "writtenOn": "2026-12-28T14:30:45Z",
+      "side": 1,
+      "message": "```suggestion\n                    Intent(MOMENTS_ACTION)\n                        .setPackage(momentsPackage)\n```\nMakes sure the signal goes to the same app because right now, the first app that accepts this intent becomes the home app without asking the user.",
+      "range": {
+        "startLine": 250,
+        "startChar": 20,
+        "endLine": 250,
+        "endChar": 26
+      },
+      "revId": "c593acd6dfd6174b5422adc6aa4da49755488c48",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ef7f1bcb_eb0483ea",
+        "filename": "KeyHandler/src/org/lineageos/settings/device/KeyHandler.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 393,
+      "author": {
+        "id": 39153
+      },
+      "writtenOn": "2026-12-28T14:30:45Z",
+      "side": 1,
+      "message": "```suggestion\n            \"com.fairphone.spring.launcher.extra.switch_button_state\"\n        private val MOMENTS_PACKAGES \u003d\n            listOf(\"com.fairphone.spring.launcher\", \"org.thayyil.spring.launcher\")\n```\nBuilds the list used by the first edit.\n`com.fairphone.spring.launcher` is the official Fairphone Moments APK\n`org.thayyil.spring.launcher` is the F-Droid fork",
+      "revId": "c593acd6dfd6174b5422adc6aa4da49755488c48",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
