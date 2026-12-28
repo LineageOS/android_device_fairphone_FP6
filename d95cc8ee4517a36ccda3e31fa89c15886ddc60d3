@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2ad76672_d54c5144",
+        "filename": "KeyHandler/src/org/lineageos/settings/device/KeyHandler.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 39153
+      },
+      "writtenOn": "2026-12-28T13:06:24Z",
+      "side": 1,
+      "message": "```suggestion\n                    // Moments manages its own DND mode\n```\nRemove this line, otherwise if the top position is \"Silent\", it shows that it\u0027s going in silent mode but is actually going back in normal mode. Tested working without this line.",
+      "range": {
+        "startLine": 197,
+        "startChar": 30,
+        "endLine": 198,
+        "endChar": 31
+      },
+      "revId": "d95cc8ee4517a36ccda3e31fa89c15886ddc60d3",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
