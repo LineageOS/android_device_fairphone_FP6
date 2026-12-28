@@ -20,6 +20,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "974fa630_929ca4e2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38991
+      },
+      "writtenOn": "2026-12-28T16:23:16Z",
+      "side": 1,
+      "message": "Also meant to add - I intend to use a more stock FairphoneOS to measure the behavior there. I believe that a lot of the quirky behaviors seen are present there as well when using the Moment swit (at least based on the Youtube and forum feedback i have seen). I would like to confirm/deny that as well as bring some of that first hand experience to this changeset.",
+      "revId": "c593acd6dfd6174b5422adc6aa4da49755488c48",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "87777765_d4f31428",
         "filename": "KeyHandler/src/org/lineageos/settings/device/KeyHandler.kt",
         "patchSetId": 2
