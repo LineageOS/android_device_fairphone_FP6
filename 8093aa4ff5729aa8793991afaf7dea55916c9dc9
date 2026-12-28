@@ -16,6 +16,24 @@
       "message": "Tested on my FP6 (LineageOS 24.0 20261221), with only this value changed in the overlay file, not a full build :\n* It works: strength goes correctly at 90 when slider is at minimum, and it\u0027s much darker than before (but still readable, even in daylight).\n* No flicker, and fine after turning the screen off and on.\n* I wouldn\u0027t say the current 50 value is \"barely noticeable\" but there is definitively no reason to me to limit the value to 50, and it\u0027s definitively more comfortable in complete darkness\nOne little side effect : the slider stores its position, not the absolute brightness so people already using Extra dim will get a darker screen at the same slider position.",
       "revId": "8093aa4ff5729aa8793991afaf7dea55916c9dc9",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cc4131b4_8cf50981",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 26593
+      },
+      "writtenOn": "2026-12-28T18:10:57Z",
+      "side": 1,
+      "message": "Thank you Emerick for taking the time to review and test my patch. Sorry if my \"barely noticeable\" take was controversial, I wasn\u0027t trying to be dramatic, I really meant it. I have a high sensitivity to light and am easily dazzled, yet I had not realized it may have biased me a bit here. That\u0027s an accessibility feature for a reason I guess.",
+      "parentUuid": "ac4e2952_4e8d0c9b",
+      "revId": "8093aa4ff5729aa8793991afaf7dea55916c9dc9",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
