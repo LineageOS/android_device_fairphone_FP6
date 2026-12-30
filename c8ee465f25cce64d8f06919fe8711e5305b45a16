@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "38d440c3_6f217563",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29415
+      },
+      "writtenOn": "2026-12-30T09:38:15Z",
+      "side": 1,
+      "message": "Just as an example and something to do for newly shipping devices, not worth the risk wrt userdata for anything currently shipping",
+      "revId": "c8ee465f25cce64d8f06919fe8711e5305b45a16",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
